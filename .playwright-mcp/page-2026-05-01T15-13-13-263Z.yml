@@ -1,0 +1,392 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - link "Back to FIFA" [ref=e4] [cursor=pointer]:
+      - /url: https://www.ea.com/fifa/ultimate-team/features
+    - link [ref=e5] [cursor=pointer]:
+      - /url: https://www.ea.com
+  - main [ref=e2]:
+    - generic [ref=e6]:
+      - generic [ref=e139]:
+        - generic [ref=e140]:
+          - text: 
+          - heading "SBC" [level=1] [ref=e141]
+          - generic [ref=e142]:
+            - generic [ref=e143]: 33,436
+            - generic [ref=e144] [cursor=pointer]:  0
+          - generic [ref=e145]:
+            - generic [ref=e146]:
+              - generic [ref=e147]: Est. May 2024
+              - generic [ref=e148]: CHAMOS SMP
+            - img [ref=e149]
+          - button " 1" [ref=e151] [cursor=pointer]:
+            - text: 
+            - text: "1"
+        - generic [ref=e153]:
+          - generic [ref=e155]:
+            - button "All" [ref=e156] [cursor=pointer]
+            - button "Favourites" [active] [ref=e157] [cursor=pointer]
+            - button "Players" [ref=e158] [cursor=pointer]
+            - button "Upgrades" [ref=e159] [cursor=pointer]
+            - button "Challenges" [ref=e160] [cursor=pointer]
+            - button "Icons" [ref=e161] [cursor=pointer]
+            - button "Foundations" [ref=e162] [cursor=pointer]
+          - generic [ref=e163]:
+            - text: 
+            - generic [ref=e164]:
+              - generic [ref=e2238] [cursor=pointer]:
+                - generic [ref=e2239]:
+                  - generic [ref=e2240]:
+                    - img [ref=e2241]
+                    - heading "Week 2 TOTS Upgrade" [level=1] [ref=e2243]
+                    - generic [ref=e2244]:
+                      - button "" [ref=e2245]
+                      - text: 
+                  - generic [ref=e2246]:
+                    - generic [ref=e2247]:
+                      - generic [ref=e2248]:
+                        - generic [ref=e2249]: Earn a pack containing 1 TOTS or TOTS Breakthrough Player Item from the Premier League, Barclays WSL or EFL Team of the Season Squads.
+                        - generic [ref=e2252]: 0/2 SBCs
+                      - generic [ref=e2253]:
+                        - generic [ref=e2254]: Group Rewards
+                        - list [ref=e2255]:
+                          - listitem [ref=e2256]:
+                            - generic [ref=e2258]: x1 TOTS Week 2 Player Pack (Untradeable)
+                    - generic [ref=e2261]:
+                      - img [ref=e2262]
+                      - text: 
+                - generic [ref=e2264]:
+                  - generic [ref=e2265]:
+                    - text: 
+                    - generic [ref=e2266]: "Repeatable: 3"
+                  - generic [ref=e2267]:
+                    - text: 
+                    - generic [ref=e2268]: 1 Hours 46 Mins
+                  - generic [ref=e2269]:
+                    - text: 
+                    - generic [ref=e2270]: "Expires In: 1 Hours 46 Mins"
+              - generic [ref=e2271] [cursor=pointer]:
+                - generic [ref=e2272]:
+                  - generic [ref=e2273]:
+                    - img [ref=e2274]
+                    - heading "1 of 3 Week 2 TOTS Player Pick" [level=1] [ref=e2276]
+                    - generic [ref=e2277]:
+                      - button "" [ref=e2278]
+                      - text: 
+                  - generic [ref=e2279]:
+                    - generic [ref=e2280]:
+                      - generic [ref=e2281]:
+                        - generic [ref=e2282]: Earn 1 of 3 TOTS or TOTS Breakthrough Player Items from the Premier League, Barclays WSL or EFL Team of the Season Squads.
+                        - generic [ref=e2285]: 0/3 SBCs
+                      - generic [ref=e2286]:
+                        - generic [ref=e2287]: Group Rewards
+                        - list [ref=e2288]:
+                          - listitem [ref=e2289]:
+                            - generic [ref=e2291]: x1 1 of 3 PL/BWSL/EFL TOTS (Untradeable)
+                    - generic [ref=e2294]:
+                      - img
+                      - generic [ref=e2296]: Item Pick
+                - generic [ref=e2299]:
+                  - generic [ref=e2300]:
+                    - text: 
+                    - generic [ref=e2301]: "Repeatable: 2"
+                  - generic [ref=e2302]:
+                    - text: 
+                    - generic [ref=e2303]: 1 Hours 46 Mins
+                  - generic [ref=e2304]:
+                    - text: 
+                    - generic [ref=e2305]: "Expires In: 5 Days 1 Hours"
+              - generic [ref=e2306] [cursor=pointer]:
+                - generic [ref=e2307]:
+                  - generic [ref=e2308]:
+                    - img [ref=e2309]
+                    - heading "1 of 4 81+ Player Pick" [level=1] [ref=e2310]
+                    - generic [ref=e2311]:
+                      - button "" [ref=e2312]
+                      - text: 
+                  - generic [ref=e2313]:
+                    - generic [ref=e2314]:
+                      - generic [ref=e2315]:
+                        - generic [ref=e2316]: Earn 1 of 4 Rare Gold Player Items, rated 81 or higher.
+                        - generic [ref=e2319]: 0/1 SBCs
+                      - generic [ref=e2320]:
+                        - generic [ref=e2321]: Group Rewards
+                        - list [ref=e2322]:
+                          - listitem [ref=e2323]:
+                            - generic [ref=e2325]: x1 1 of 4 81+ Rare Gold Players (Untradeable)
+                    - generic [ref=e2328]:
+                      - img
+                      - generic [ref=e2330]: Item Pick
+                - generic [ref=e2333]:
+                  - generic [ref=e2334]:
+                    - text: 
+                    - generic [ref=e2335]: Repeatable
+                  - text: 
+                  - generic [ref=e2336]:
+                    - text: 
+                    - generic [ref=e2337]: "Expires In: 3 Days 1 Hours"
+              - generic [ref=e2338] [cursor=pointer]:
+                - generic [ref=e2339]:
+                  - generic [ref=e2340]:
+                    - img [ref=e2341]
+                    - heading "14x 83+ Upgrade" [level=1] [ref=e2342]
+                    - generic [ref=e2343]:
+                      - button "" [ref=e2344]
+                      - text: 
+                  - generic [ref=e2345]:
+                    - generic [ref=e2346]:
+                      - generic [ref=e2347]:
+                        - generic [ref=e2348]: Earn a pack containing 14 Rare Gold Player Items, rated 83 or higher.
+                        - generic [ref=e2351]: 0/1 SBCs
+                      - generic [ref=e2352]:
+                        - generic [ref=e2353]: Group Rewards
+                        - list [ref=e2354]:
+                          - listitem [ref=e2355]:
+                            - generic [ref=e2357]: x1 14x 83+ Rare Gold Players Pack (Untradeable)
+                    - generic [ref=e2360]:
+                      - img [ref=e2361]
+                      - text: 
+                - generic [ref=e2363]:
+                  - generic [ref=e2364]:
+                    - text: 
+                    - generic [ref=e2365]: "Repeatable: 2"
+                  - generic [ref=e2366]:
+                    - text: 
+                    - generic [ref=e2367]: 1 Hours 46 Mins
+                  - generic [ref=e2368]:
+                    - text: 
+                    - generic [ref=e2369]: "Expires In: 14 Days 1 Hours"
+              - generic [ref=e2370] [cursor=pointer]:
+                - generic [ref=e2371]:
+                  - generic [ref=e2372]:
+                    - img [ref=e2373]
+                    - heading "Provisions Upgrade" [level=1] [ref=e2374]
+                    - generic [ref=e2375]:
+                      - button "" [ref=e2376]
+                      - text: 
+                  - generic [ref=e2377]:
+                    - generic [ref=e2378]:
+                      - generic [ref=e2379]:
+                        - generic [ref=e2380]: Earn a pack containing 15 Common Gold Player Items and 25 Rare Gold Player items, rated 80 or lower.
+                        - generic [ref=e2383]: 0/1 SBCs
+                      - generic [ref=e2384]:
+                        - generic [ref=e2385]: Group Rewards
+                        - list [ref=e2386]:
+                          - listitem [ref=e2387]:
+                            - generic [ref=e2389]: x1 Provisions Pack (Untradeable)
+                    - generic [ref=e2392]:
+                      - img [ref=e2393]
+                      - text: 
+                - generic [ref=e2395]:
+                  - generic [ref=e2396]:
+                    - text: 
+                    - generic [ref=e2397]: "Repeatable: 5"
+                  - generic [ref=e2398]:
+                    - text: 
+                    - generic [ref=e2399]: 1 Hours 46 Mins
+                  - generic [ref=e2400]:
+                    - text: 
+                    - generic [ref=e2401]: "Expires In: 14 Days 1 Hours"
+              - generic [ref=e2402] [cursor=pointer]:
+                - generic [ref=e2403]:
+                  - generic [ref=e2404]:
+                    - img [ref=e2405]
+                    - heading "Daily Bronze Upgrade" [level=1] [ref=e2406]
+                    - generic [ref=e2407]:
+                      - button "" [ref=e2408]
+                      - text: 
+                  - generic [ref=e2409]:
+                    - generic [ref=e2410]:
+                      - generic [ref=e2411]:
+                        - generic [ref=e2412]: Earn a Premium Bronze Players Pack!
+                        - generic [ref=e2415]: 0/1 SBCs
+                      - generic [ref=e2416]:
+                        - generic [ref=e2417]: Group Rewards
+                        - list [ref=e2418]:
+                          - listitem [ref=e2419]:
+                            - generic [ref=e2421]: x1 BRONZE PLAYERS PREMIUM (Untradeable)
+                    - generic [ref=e2424]:
+                      - img [ref=e2425]
+                      - text: 
+                - generic [ref=e2427]:
+                  - generic [ref=e2428]:
+                    - text: 
+                    - generic [ref=e2429]: "Repeatable: 5"
+                  - generic [ref=e2430]:
+                    - text: 
+                    - generic [ref=e2431]: 2 Hours 46 Mins
+                  - generic [ref=e2432]:
+                    - text: 
+                    - generic [ref=e2433]: "Expires In: 27 Days 1 Hours"
+              - generic [ref=e2434] [cursor=pointer]:
+                - generic [ref=e2435]:
+                  - generic [ref=e2436]:
+                    - img [ref=e2437]
+                    - heading "Daily Rare Gold Upgrade" [level=1] [ref=e2438]
+                    - generic [ref=e2439]:
+                      - button "" [ref=e2440]
+                      - text: 
+                  - generic [ref=e2441]:
+                    - generic [ref=e2442]:
+                      - generic [ref=e2443]:
+                        - generic [ref=e2444]: Earn a pack containing 5 Rare Gold Player Items, rated 78 or lower.
+                        - generic [ref=e2447]: 0/1 SBCs
+                      - generic [ref=e2448]:
+                        - generic [ref=e2449]: Group Rewards
+                        - list [ref=e2450]:
+                          - listitem [ref=e2451]:
+                            - generic [ref=e2453]: x1 5x Max. 78 Rare Gold Players Pack (Untradeable)
+                    - generic [ref=e2456]:
+                      - img [ref=e2457]
+                      - text: 
+                - generic [ref=e2459]:
+                  - generic [ref=e2460]:
+                    - text: 
+                    - generic [ref=e2461]: "Repeatable: 5"
+                  - generic [ref=e2462]:
+                    - text: 
+                    - generic [ref=e2463]: 2 Hours 46 Mins
+                  - generic [ref=e2464]:
+                    - text: 
+                    - generic [ref=e2465]: "Expires In: 27 Days 1 Hours"
+              - generic [ref=e2466] [cursor=pointer]:
+                - generic [ref=e2467]:
+                  - generic [ref=e2468]:
+                    - img [ref=e2469]
+                    - heading "84+ TOTW Upgrade" [level=1] [ref=e2470]
+                    - generic [ref=e2471]:
+                      - button "" [ref=e2472]
+                      - text: 
+                  - generic [ref=e2473]:
+                    - generic [ref=e2474]:
+                      - generic [ref=e2475]:
+                        - generic [ref=e2476]: 84+ TOTW Upgrade
+                        - generic [ref=e2479]: 0/1 SBCs
+                      - generic [ref=e2480]:
+                        - generic [ref=e2481]: Group Rewards
+                        - list [ref=e2482]:
+                          - listitem [ref=e2483]:
+                            - generic [ref=e2485]: x1 84+ TOTW 1-30 Player Pack (Untradeable)
+                    - generic [ref=e2488]:
+                      - img [ref=e2489]
+                      - text: 
+                - generic [ref=e2491]:
+                  - generic [ref=e2492]:
+                    - text: 
+                    - generic [ref=e2493]: Repeatable
+                  - text: 
+                  - generic [ref=e2494]:
+                    - text: 
+                    - generic [ref=e2495]: "Expires In: 28 Days 1 Hours"
+              - generic [ref=e2496] [cursor=pointer]:
+                - generic [ref=e2497]:
+                  - generic [ref=e2498]:
+                    - img [ref=e2499]
+                    - heading "TOTS Crafting Upgrade" [level=1] [ref=e2500]
+                    - generic [ref=e2501]:
+                      - button "" [ref=e2502]
+                      - text: 
+                  - generic [ref=e2503]:
+                    - generic [ref=e2504]:
+                      - generic [ref=e2505]:
+                        - generic [ref=e2506]: Complete this challenge to progress towards earning the TOTS Crafting Objective group reward.
+                        - generic [ref=e2509]: 0/1 SBCs
+                      - generic [ref=e2510]:
+                        - generic [ref=e2511]: Group Rewards
+                        - list [ref=e2512]:
+                          - listitem [ref=e2513]:
+                            - generic [ref=e2515]: x1 5x 77+ Rare Gold Players Pack (Untradeable)
+                    - generic [ref=e2518]:
+                      - img [ref=e2519]
+                      - text: 
+                - generic [ref=e2521]:
+                  - generic [ref=e2522]:
+                    - text: 
+                    - generic [ref=e2523]: Repeatable
+                  - text: 
+                  - generic [ref=e2524]:
+                    - text: 
+                    - generic [ref=e2525]: "Expires In: 28 Days 1 Hours"
+              - generic [ref=e2526]:
+                - generic [ref=e2527]:
+                  - generic [ref=e2528]:
+                    - img [ref=e2529]
+                    - heading "5 of 10 79+ Player Pick" [level=1] [ref=e2530]
+                    - generic [ref=e2531]:
+                      - button "" [ref=e2532] [cursor=pointer]
+                      - text: 
+                  - generic [ref=e2535]:
+                    - generic [ref=e2536]: Earn 5 of 10 Rare Gold Player Items, rated 79 or higher.
+                    - generic [ref=e2540]: 2/2 SBCs
+                - generic [ref=e2541]:
+                  - generic [ref=e2542]:
+                    - text: 
+                    - generic [ref=e2543]: "Repeatable: 0"
+                  - generic [ref=e2544]:
+                    - text: 
+                    - generic [ref=e2545]: 1 Hours 46 Mins
+                  - text: 
+              - generic [ref=e2546]:
+                - generic [ref=e2547]:
+                  - generic [ref=e2548]:
+                    - img [ref=e2549]
+                    - heading "Daily Silver Upgrade" [level=1] [ref=e2550]
+                    - generic [ref=e2551]:
+                      - button "" [ref=e2552] [cursor=pointer]
+                      - text: 
+                  - generic [ref=e2555]:
+                    - generic [ref=e2556]: Earn a Premium Silver Players Pack!
+                    - generic [ref=e2560]: 1/1 SBCs
+                - generic [ref=e2561]:
+                  - generic [ref=e2562]:
+                    - text: 
+                    - generic [ref=e2563]: "Repeatable: 0"
+                  - generic [ref=e2564]:
+                    - text: 
+                    - generic [ref=e2565]: 2 Hours 46 Mins
+                  - text: 
+              - generic [ref=e2566]:
+                - generic [ref=e2567]:
+                  - generic [ref=e2568]:
+                    - img [ref=e2569]
+                    - heading "Daily Common Gold Upgrade" [level=1] [ref=e2570]
+                    - generic [ref=e2571]:
+                      - button "" [ref=e2572] [cursor=pointer]
+                      - text: 
+                  - generic [ref=e2575]:
+                    - generic [ref=e2576]: Earn a pack containing 11 Gold Player Items (10 Common, 1 Rare).
+                    - generic [ref=e2580]: 1/1 SBCs
+                - generic [ref=e2581]:
+                  - generic [ref=e2582]:
+                    - text: 
+                    - generic [ref=e2583]: "Repeatable: 0"
+                  - generic [ref=e2584]:
+                    - text: 
+                    - generic [ref=e2585]: 2 Hours 46 Mins
+                  - text: 
+          - button "" [ref=e2237] [cursor=pointer]
+      - navigation [ref=e89]:
+        - button " Home" [ref=e90] [cursor=pointer]:
+          - text: 
+          - generic [ref=e91]: Home
+        - button " Squads" [ref=e92] [cursor=pointer]:
+          - text: 
+          - generic [ref=e93]: Squads
+        - button " Transfers" [ref=e94] [cursor=pointer]:
+          - text: 
+          - generic [ref=e95]: Transfers
+        - button " Store" [ref=e96] [cursor=pointer]:
+          - text: 
+          - generic [ref=e97]: Store
+        - button " Club" [ref=e98] [cursor=pointer]:
+          - text: 
+          - generic [ref=e99]: Club
+        - button " SBC" [ref=e100] [cursor=pointer]:
+          - text: 
+          - generic [ref=e101]: SBC
+        - button " Evolutions" [ref=e102] [cursor=pointer]:
+          - text: 
+          - generic [ref=e103]: Evolutions
+        - button " Settings" [ref=e104] [cursor=pointer]:
+          - text: 
+          - generic [ref=e105]: Settings
+  - text: 

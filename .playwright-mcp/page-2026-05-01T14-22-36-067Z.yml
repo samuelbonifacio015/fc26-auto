@@ -1,0 +1,158 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e462]:
+        - generic [ref=e463]:
+          - button " [ Digit1 ]" [ref=e551] [cursor=pointer]
+          - heading "Search the Transfer Market" [level=1] [ref=e942]
+          - generic [ref=e465]:
+            - generic [ref=e466]: v26.0.28
+            - link "@paleta" [ref=e468] [cursor=pointer]:
+              - /url: https://twitter.com/paleta
+          - link [ref=e470] [cursor=pointer]:
+            - /url: https://ceneka.net/mp/d/paletaeaa
+            - img [ref=e471]
+          - link [ref=e473] [cursor=pointer]:
+            - /url: https://paypal.me/paletools
+            - img [ref=e474]
+          - generic [ref=e475]: Grid Mode
+          - generic [ref=e479]: Wide Mode
+          - generic [ref=e483]:
+            - generic [ref=e484] [cursor=pointer]: 35,736
+            - generic [ref=e485] [cursor=pointer]:  0
+          - generic [ref=e486]:
+            - generic [ref=e487]:
+              - generic [ref=e488]: Est. May 2024
+              - generic [ref=e489]: CHAMOS SMP
+              - generic [ref=e490]:
+                - text: "W-D-L:"
+                - generic [ref=e491]: 
+            - img [ref=e492]
+          - button " 1" [ref=e494] [cursor=pointer]:
+            - text: 
+            - text: "1"
+        - generic [ref=e943]:
+          - generic [ref=e945]:
+            - button "Players" [ref=e946] [cursor=pointer]
+            - button "Managers" [ref=e947] [cursor=pointer]
+            - button "Club Items" [ref=e948] [cursor=pointer]
+            - button "Consumables" [ref=e949] [cursor=pointer]
+          - generic [ref=e951]:
+            - generic [ref=e952]:
+              - list
+              - generic [ref=e953]:
+                - generic [ref=e954]:
+                  - textbox "Filter name" [ref=e955]
+                  - button "Save" [ref=e956] [cursor=pointer]
+                  - button "Delete" [ref=e957] [cursor=pointer]
+                  - generic [ref=e959] [cursor=pointer]:  -- Select a filter to load --
+                - textbox "Player Rating" [ref=e963]
+              - generic [ref=e964]:
+                - generic [ref=e966]:
+                  - generic [ref=e967]:
+                    - text: 
+                    - button "" [ref=e968] [cursor=pointer]
+                    - textbox "Type Player Name" [ref=e969]: Carvajal
+                  - text: 
+                - generic [ref=e972] [cursor=pointer]:
+                  - img [ref=e973]
+                  - generic [ref=e974]:  Quality
+                  - text: 
+                - text:  
+                - generic [ref=e977] [cursor=pointer]:
+                  - img [ref=e978]
+                  - generic [ref=e979]:  Rarity
+                  - text: 
+                - generic [ref=e982] [cursor=pointer]:
+                  - img [ref=e983]
+                  - generic [ref=e984]:  Position
+                  - text: 
+                - generic [ref=e987] [cursor=pointer]:
+                  - img [ref=e988]
+                  - generic [ref=e989]:  Chemistry Style
+                  - text: 
+                - generic [ref=e992]:
+                  - img [ref=e993]
+                  - generic [ref=e994]:  Country/Region
+                  - text: 
+                - generic [ref=e997]:
+                  - img [ref=e998]
+                  - generic [ref=e999]:  League
+                  - text: 
+                - generic [ref=e1002]:
+                  - img [ref=e1003]
+                  - generic [ref=e1004]:  Club
+                  - text: 
+                - generic [ref=e1007] [cursor=pointer]:
+                  - img [ref=e1008]
+                  - generic [ref=e1009]:  PlayStyles
+                  - text: 
+              - generic [ref=e1010]:
+                - generic [ref=e1011]:
+                  - heading "Bid Price:" [level=1] [ref=e1012]
+                  - button "Clear [ Backquote]" [disabled] [ref=e1013]
+                - generic [ref=e1014]:
+                  - generic [ref=e1015]:
+                    - generic [ref=e1016]: "Min:"
+                    - generic [ref=e1017]:
+                      - button "" [disabled] [ref=e1018]
+                      - textbox "Any" [ref=e1019]
+                      - button "" [ref=e1020] [cursor=pointer]
+                  - generic [ref=e1021]:
+                    - generic [ref=e1022]: "Max:"
+                    - generic [ref=e1023]:
+                      - button " [ ArrowLeft ]" [disabled] [ref=e1024]
+                      - textbox "Any" [ref=e1025]
+                      - button " [ ArrowRight ]" [ref=e1026] [cursor=pointer]
+                - generic [ref=e1027]:
+                  - heading "Buy Now Price:" [level=1] [ref=e1028]
+                  - button "Clear" [ref=e1029] [cursor=pointer]
+                - generic [ref=e1030]:
+                  - generic [ref=e1031]:
+                    - generic [ref=e1032]: "Min:"
+                    - generic [ref=e1033]:
+                      - button "" [ref=e1034] [cursor=pointer]
+                      - textbox "Any" [ref=e1035]: "200"
+                      - button "" [ref=e1036] [cursor=pointer]
+                  - generic [ref=e1037]:
+                    - generic [ref=e1038]: "Max:"
+                    - generic [ref=e1039]:
+                      - button " [ ArrowLeft ]" [disabled] [ref=e1040]
+                      - textbox "Any" [ref=e1041]
+                      - button " [ ArrowRight ]" [ref=e1042] [cursor=pointer]
+            - generic [ref=e1043]:
+              - button "Reset" [ref=e1044] [cursor=pointer]
+              - button "Search [ Digit2]" [ref=e1045] [cursor=pointer]
+              - button "Snipe +Buy Now [ BracketLeft]" [ref=e1046] [cursor=pointer]
+      - navigation [ref=e440]:
+        - button " Home" [ref=e441] [cursor=pointer]:
+          - text: 
+          - generic [ref=e442]: Home
+        - button " Squads" [ref=e443] [cursor=pointer]:
+          - text: 
+          - generic [ref=e444]: Squads
+        - button " Transfers" [ref=e445] [cursor=pointer]:
+          - text: 
+          - generic [ref=e446]: Transfers
+        - button " Store" [ref=e447] [cursor=pointer]:
+          - text: 
+          - generic [ref=e448]: Store
+        - button " Club" [ref=e449] [cursor=pointer]:
+          - text: 
+          - generic [ref=e450]: Club
+        - button " SBC" [ref=e451] [cursor=pointer]:
+          - text: 
+          - generic [ref=e452]: SBC
+        - button " Evolutions" [ref=e453] [cursor=pointer]:
+          - text: 
+          - generic [ref=e454]: Evolutions
+        - button " Settings" [ref=e455] [cursor=pointer]:
+          - text: 
+          - generic [ref=e456]: Settings
+        - button "Paletools" [ref=e457] [cursor=pointer]:
+          - img [ref=e458]
+          - generic [ref=e459]: Paletools
+        - button " Club Analyzer" [ref=e460] [cursor=pointer]:
+          - text: 
+          - generic [ref=e461]: Club Analyzer
+  - text: 

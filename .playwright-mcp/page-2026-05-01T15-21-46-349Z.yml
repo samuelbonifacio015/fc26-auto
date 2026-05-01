@@ -1,0 +1,2319 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e16]:
+      - generic [ref=e175]:
+        - generic [ref=e176]:
+          - text:  [ Digit1 ]
+          - heading "SBC" [level=1] [ref=e177]
+          - generic [ref=e178]:
+            - generic [ref=e179]: v26.0.28
+            - link "@paleta" [ref=e181] [cursor=pointer]:
+              - /url: https://twitter.com/paleta
+          - link [ref=e183] [cursor=pointer]:
+            - /url: https://ceneka.net/mp/d/paletaeaa
+            - img [ref=e184]
+          - link [ref=e186] [cursor=pointer]:
+            - /url: https://paypal.me/paletools
+            - img [ref=e187]
+          - generic [ref=e188]: Grid Mode
+          - generic [ref=e192]: Wide Mode
+          - generic [ref=e196]:
+            - generic [ref=e197] [cursor=pointer]: 33,436
+            - generic [ref=e198] [cursor=pointer]:  0
+          - generic [ref=e199]:
+            - generic [ref=e200]:
+              - generic [ref=e201]: Est. May 2024
+              - generic [ref=e202]: CHAMOS SMP
+              - generic [ref=e203]:
+                - text: "W-D-L:"
+                - generic [ref=e204]: 
+            - img [ref=e205]
+          - button " 1" [ref=e207] [cursor=pointer]:
+            - text: 
+            - text: "1"
+        - generic [ref=e209]:
+          - generic [ref=e211]:
+            - generic [ref=e212]:
+              - textbox "Search" [ref=e213]
+              - combobox [ref=e214]:
+                - option "-- Sort By --" [selected]
+                - option "Newly added first"
+                - option "Closes expiration first"
+                - option "More Times Completed first"
+                - option "More completed first"
+            - button "SBC Templates" [ref=e215] [cursor=pointer]
+            - button "All" [ref=e216] [cursor=pointer]
+            - button "Favourites" [ref=e217] [cursor=pointer]
+            - button "Players" [ref=e218] [cursor=pointer]
+            - button "Upgrades" [ref=e219] [cursor=pointer]
+            - button "Challenges" [ref=e220] [cursor=pointer]
+            - button "Icons" [ref=e221] [cursor=pointer]
+            - button "Foundations" [ref=e222] [cursor=pointer]
+            - button "Hidden" [ref=e223] [cursor=pointer]
+          - generic [ref=e224]:
+            - text: 
+            - generic [ref=e225]:
+              - generic [ref=e226] [cursor=pointer]:
+                - generic [ref=e227]:
+                  - generic [ref=e228]:
+                    - img [ref=e229]
+                    - heading "Week 2 TOTS Upgrade" [level=1] [ref=e231]
+                    - generic [ref=e232]:
+                      - button "" [ref=e233]
+                      - text: 
+                      - button "" [ref=e234]
+                      - text: 
+                  - generic [ref=e235]:
+                    - generic [ref=e236]:
+                      - generic [ref=e237]:
+                        - generic [ref=e238]: Earn a pack containing 1 TOTS or TOTS Breakthrough Player Item from the Premier League, Barclays WSL or EFL Team of the Season Squads.
+                        - generic [ref=e241]: 0/2 SBCs
+                      - generic [ref=e242]:
+                        - generic [ref=e243]: Group Rewards
+                        - list [ref=e244]:
+                          - listitem [ref=e245]:
+                            - generic [ref=e247]: x1 TOTS Week 2 Player Pack (Untradeable)
+                    - generic [ref=e250]:
+                      - img [ref=e251]
+                      - text: 
+                - generic [ref=e253]:
+                  - generic [ref=e254]:
+                    - text: 
+                    - generic [ref=e255]: "Repeatable: 3"
+                  - generic [ref=e256]:
+                    - text: 
+                    - generic [ref=e257]: 1 Hours 38 Mins
+                  - generic [ref=e258]:
+                    - text: 
+                    - generic [ref=e259]: "Expires In: 1 Hours 38 Mins"
+                  - generic [ref=e260]:
+                    - text: 
+                    - generic [ref=e261]: Completed 0 times
+              - generic [ref=e262] [cursor=pointer]:
+                - generic [ref=e263]:
+                  - generic [ref=e264]:
+                    - img [ref=e265]
+                    - heading "Premier League TOTS Upgrade" [level=1] [ref=e267]
+                    - generic [ref=e268]:
+                      - button "" [ref=e269]
+                      - text: 
+                      - button "" [ref=e270]
+                      - text: 
+                  - generic [ref=e271]:
+                    - generic [ref=e272]:
+                      - generic [ref=e273]:
+                        - generic [ref=e274]: Earn a pack containing 1 TOTS or TOTS Breakthrough Player Item from Premier League.
+                        - generic [ref=e277]: 0/2 SBCs
+                      - generic [ref=e278]:
+                        - generic [ref=e279]: Group Rewards
+                        - list [ref=e280]:
+                          - listitem [ref=e281]:
+                            - generic [ref=e283]: x1 Premier League TOTS Player Pack (Untradeable)
+                    - generic [ref=e286]:
+                      - img [ref=e287]
+                      - text: 
+                - generic [ref=e289]:
+                  - generic [ref=e290]:
+                    - text: 
+                    - generic [ref=e291]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e292]:
+                    - text: 
+                    - generic [ref=e293]: "Expires In: 5 Days 1 Hours"
+                  - text: 
+              - generic [ref=e294] [cursor=pointer]:
+                - generic [ref=e295]:
+                  - generic [ref=e296]:
+                    - img [ref=e297]
+                    - heading "1 of 3 Week 2 TOTS Player Pick" [level=1] [ref=e299]
+                    - generic [ref=e300]:
+                      - button "" [ref=e301]
+                      - text: 
+                      - button "" [ref=e302]
+                      - text: 
+                  - generic [ref=e303]:
+                    - generic [ref=e304]:
+                      - generic [ref=e305]:
+                        - generic [ref=e306]: Earn 1 of 3 TOTS or TOTS Breakthrough Player Items from the Premier League, Barclays WSL or EFL Team of the Season Squads.
+                        - generic [ref=e309]: 0/3 SBCs
+                      - generic [ref=e310]:
+                        - generic [ref=e311]: Group Rewards
+                        - list [ref=e312]:
+                          - listitem [ref=e313]:
+                            - generic [ref=e315]: x1 1 of 3 PL/BWSL/EFL TOTS (Untradeable)
+                    - generic [ref=e318]:
+                      - img
+                      - generic [ref=e320]: Item Pick
+                - generic [ref=e323]:
+                  - generic [ref=e324]:
+                    - text: 
+                    - generic [ref=e325]: "Repeatable: 2"
+                  - generic [ref=e326]:
+                    - text: 
+                    - generic [ref=e327]: 1 Hours 38 Mins
+                  - generic [ref=e328]:
+                    - text: 
+                    - generic [ref=e329]: "Expires In: 5 Days 1 Hours"
+                  - generic [ref=e330]:
+                    - text: 
+                    - generic [ref=e331]: Completed 0 times
+              - generic [ref=e332] [cursor=pointer]:
+                - generic [ref=e333]:
+                  - generic [ref=e334]:
+                    - img [ref=e335]
+                    - heading "Manuel Locatelli" [level=1] [ref=e337]
+                    - generic [ref=e338]:
+                      - button "" [ref=e339]
+                      - text: 
+                      - button "" [ref=e340]
+                      - text: 
+                  - generic [ref=e341]:
+                    - generic [ref=e342]:
+                      - generic [ref=e343]:
+                        - generic [ref=e344]: Earn a special TOTS Honourable Mentions Manuel Locatelli.
+                        - generic [ref=e347]: 0/7 SBCs
+                      - generic [ref=e348]:
+                        - generic [ref=e349]: Group Rewards
+                        - list [ref=e350]:
+                          - listitem [ref=e351]:
+                            - generic [ref=e353]: x1 TOTS Honourable Mentions Locatelli (Untradeable)
+                    - generic [ref=e356]:
+                      - generic [ref=e359]: Locatelli
+                      - generic [ref=e360]:
+                        - generic [ref=e361]:
+                          - generic [ref=e362]: "93"
+                          - generic [ref=e363]: CM
+                          - generic [ref=e364]: 
+                          - generic [ref=e365]: 
+                        - generic [ref=e366]:
+                          - generic [ref=e367]:
+                            - generic [ref=e368]: PAC
+                            - generic [ref=e369]: "90"
+                          - generic [ref=e370]:
+                            - generic [ref=e371]: SHO
+                            - generic [ref=e372]: "86"
+                          - generic [ref=e373]:
+                            - generic [ref=e374]: PAS
+                            - generic [ref=e375]: "92"
+                          - generic [ref=e376]:
+                            - generic [ref=e377]: DRI
+                            - generic [ref=e378]: "91"
+                          - generic [ref=e379]:
+                            - generic [ref=e380]: DEF
+                            - generic [ref=e381]: "93"
+                          - generic [ref=e382]:
+                            - generic [ref=e383]: PHY
+                            - generic [ref=e384]: "90"
+                        - generic [ref=e385]: ITA 1
+                        - generic [ref=e386]:
+                          - generic [ref=e387]: CDM
+                          - generic [ref=e388]: 4L 4
+                      - text:           +  +  +  
+                - generic [ref=e390]:
+                  - generic [ref=e391]:
+                    - text: 
+                    - generic [ref=e392]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e393]:
+                    - text: 
+                    - generic [ref=e394]: "Expires In: 7 Days 1 Hours"
+                  - text: 
+              - generic [ref=e395] [cursor=pointer]:
+                - generic [ref=e396]:
+                  - generic [ref=e397]:
+                    - img [ref=e398]
+                    - heading "Heung-Min Son" [level=1] [ref=e400]
+                    - generic [ref=e401]:
+                      - button "" [ref=e402]
+                      - text: 
+                      - button "" [ref=e403]
+                      - text: 
+                  - generic [ref=e404]:
+                    - generic [ref=e405]:
+                      - generic [ref=e406]:
+                        - generic [ref=e407]: Earn a special TOTS Honourable Mentions Heung-Min Son.
+                        - generic [ref=e410]: 0/11 SBCs
+                      - generic [ref=e411]:
+                        - generic [ref=e412]: Group Rewards
+                        - list [ref=e413]:
+                          - listitem [ref=e414]:
+                            - generic [ref=e416]: x1 TOTS Honourable Mentions Son (Untradeable)
+                    - generic [ref=e419]:
+                      - generic [ref=e422]: Son
+                      - generic [ref=e423]:
+                        - generic [ref=e424]:
+                          - generic [ref=e425]: "94"
+                          - generic [ref=e426]: LW
+                          - generic [ref=e427]: 
+                          - generic [ref=e428]: 
+                        - generic [ref=e429]:
+                          - generic [ref=e430]:
+                            - generic [ref=e431]: PAC
+                            - generic [ref=e432]: "93"
+                          - generic [ref=e433]:
+                            - generic [ref=e434]: SHO
+                            - generic [ref=e435]: "94"
+                          - generic [ref=e436]:
+                            - generic [ref=e437]: PAS
+                            - generic [ref=e438]: "93"
+                          - generic [ref=e439]:
+                            - generic [ref=e440]: DRI
+                            - generic [ref=e441]: "92"
+                          - generic [ref=e442]:
+                            - generic [ref=e443]: DEF
+                            - generic [ref=e444]: "53"
+                          - generic [ref=e445]:
+                            - generic [ref=e446]: PHY
+                            - generic [ref=e447]: "87"
+                        - generic [ref=e448]: MLS
+                        - generic [ref=e449]:
+                          - generic [ref=e450]: LM
+                          - generic [ref=e451]: ST
+                          - generic [ref=e452]: 4L 5
+                      - text:           +  +  +  
+                - generic [ref=e454]:
+                  - generic [ref=e455]:
+                    - text: 
+                    - generic [ref=e456]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e457]:
+                    - text: 
+                    - generic [ref=e458]: "Expires In: 7 Days 1 Hours"
+                  - text: 
+              - generic [ref=e459] [cursor=pointer]:
+                - generic [ref=e460]:
+                  - generic [ref=e461]:
+                    - img [ref=e462]
+                    - heading "Ederson" [level=1] [ref=e464]
+                    - generic [ref=e465]:
+                      - button "" [ref=e466]
+                      - text: 
+                      - button "" [ref=e467]
+                      - text: 
+                  - generic [ref=e468]:
+                    - generic [ref=e469]:
+                      - generic [ref=e470]:
+                        - generic [ref=e471]: Earn a special TOTS Honourable Mentions Ederson.
+                        - generic [ref=e474]: 0/7 SBCs
+                      - generic [ref=e475]:
+                        - generic [ref=e476]: Group Rewards
+                        - list [ref=e477]:
+                          - listitem [ref=e478]:
+                            - generic [ref=e480]: x1 TOTS Honourable Mentions Éderson (Untradeable)
+                    - generic [ref=e483]:
+                      - generic [ref=e486]: Éderson
+                      - generic [ref=e487]:
+                        - generic [ref=e488]:
+                          - generic [ref=e489]: "93"
+                          - generic [ref=e490]: CM
+                          - generic [ref=e491]: 
+                          - generic [ref=e492]: 
+                        - generic [ref=e493]:
+                          - generic [ref=e494]:
+                            - generic [ref=e495]: PAC
+                            - generic [ref=e496]: "90"
+                          - generic [ref=e497]:
+                            - generic [ref=e498]: SHO
+                            - generic [ref=e499]: "88"
+                          - generic [ref=e500]:
+                            - generic [ref=e501]: PAS
+                            - generic [ref=e502]: "90"
+                          - generic [ref=e503]:
+                            - generic [ref=e504]: DRI
+                            - generic [ref=e505]: "92"
+                          - generic [ref=e506]:
+                            - generic [ref=e507]: DEF
+                            - generic [ref=e508]: "91"
+                          - generic [ref=e509]:
+                            - generic [ref=e510]: PHY
+                            - generic [ref=e511]: "93"
+                        - generic [ref=e512]: ITA 1
+                        - generic [ref=e514]: 4L 4
+                      - text:           +  +  +  
+                - generic [ref=e516]:
+                  - generic [ref=e517]:
+                    - text: 
+                    - generic [ref=e518]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e519]:
+                    - text: 
+                    - generic [ref=e520]: "Expires In: 11 Days 1 Hours"
+                  - text: 
+              - generic [ref=e521] [cursor=pointer]:
+                - generic [ref=e522]:
+                  - generic [ref=e523]:
+                    - img [ref=e524]
+                    - heading "Bryan Mbeumo and Casemiro" [level=1] [ref=e526]
+                    - generic [ref=e527]:
+                      - button "" [ref=e528]
+                      - text: 
+                      - button "" [ref=e529]
+                      - text: 
+                  - generic [ref=e530]:
+                    - generic [ref=e531]:
+                      - generic [ref=e532]:
+                        - generic [ref=e533]: Earn a special TOTS Honourable Mentions Bryan Mbeumo and Casemiro.
+                        - generic [ref=e536]: 0/8 SBCs
+                      - generic [ref=e537]:
+                        - generic [ref=e538]: Group Rewards
+                        - list [ref=e539]:
+                          - listitem [ref=e540]:
+                            - generic [ref=e542]: x1 TOTS Honourable Mentions Mbeumo (Untradeable)
+                          - listitem [ref=e543]: +1 More
+                    - generic [ref=e546]:
+                      - generic [ref=e549]: Mbeumo
+                      - generic [ref=e550]:
+                        - generic [ref=e551]:
+                          - generic [ref=e552]: "94"
+                          - generic [ref=e553]: RW
+                          - generic [ref=e554]: 
+                          - generic [ref=e555]: 
+                        - generic [ref=e556]:
+                          - generic [ref=e557]:
+                            - generic [ref=e558]: PAC
+                            - generic [ref=e559]: "94"
+                          - generic [ref=e560]:
+                            - generic [ref=e561]: SHO
+                            - generic [ref=e562]: "94"
+                          - generic [ref=e563]:
+                            - generic [ref=e564]: PAS
+                            - generic [ref=e565]: "90"
+                          - generic [ref=e566]:
+                            - generic [ref=e567]: DRI
+                            - generic [ref=e568]: "92"
+                          - generic [ref=e569]:
+                            - generic [ref=e570]: DEF
+                            - generic [ref=e571]: "60"
+                          - generic [ref=e572]:
+                            - generic [ref=e573]: PHY
+                            - generic [ref=e574]: "85"
+                        - generic [ref=e575]: ENG 1
+                        - generic [ref=e576]:
+                          - generic [ref=e577]: RM
+                          - generic [ref=e578]: ST
+                          - generic [ref=e579]: 5R 4
+                      - text:           +  +  +  
+                - generic [ref=e581]:
+                  - generic [ref=e582]:
+                    - text: 
+                    - generic [ref=e583]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e584]:
+                    - text: 
+                    - generic [ref=e585]: "Expires In: 14 Days 1 Hours"
+                  - text: 
+              - generic [ref=e586] [cursor=pointer]:
+                - generic [ref=e587]:
+                  - generic [ref=e588]:
+                    - img [ref=e589]
+                    - heading "Bastian Schweinsteiger" [level=1] [ref=e591]
+                    - generic [ref=e592]:
+                      - button "" [ref=e593]
+                      - text: 
+                      - button "" [ref=e594]
+                      - text: 
+                  - generic [ref=e595]:
+                    - generic [ref=e596]:
+                      - generic [ref=e597]:
+                        - generic [ref=e598]: Earn a special Trophy Titans Icon Bastian Schweinsteiger, including a 5-Match Loan!
+                        - generic [ref=e601]: 0/27 SBCs
+                      - generic [ref=e602]:
+                        - generic [ref=e603]: Group Rewards
+                        - list [ref=e604]:
+                          - listitem [ref=e605]:
+                            - generic [ref=e607]: x1 Trophy Titans ICON Schweinsteiger (Untradeable)
+                    - generic [ref=e610]:
+                      - generic [ref=e613]: Schweinsteiger
+                      - generic [ref=e614]:
+                        - generic [ref=e615]:
+                          - generic [ref=e616]: "96"
+                          - generic [ref=e617]: CM
+                          - generic [ref=e618]: 
+                          - generic [ref=e619]: 
+                        - generic [ref=e620]:
+                          - generic [ref=e621]:
+                            - generic [ref=e622]: PAC
+                            - generic [ref=e623]: "88"
+                          - generic [ref=e624]:
+                            - generic [ref=e625]: SHO
+                            - generic [ref=e626]: "91"
+                          - generic [ref=e627]:
+                            - generic [ref=e628]: PAS
+                            - generic [ref=e629]: "96"
+                          - generic [ref=e630]:
+                            - generic [ref=e631]: DRI
+                            - generic [ref=e632]: "92"
+                          - generic [ref=e633]:
+                            - generic [ref=e634]: DEF
+                            - generic [ref=e635]: "92"
+                          - generic [ref=e636]:
+                            - generic [ref=e637]: PHY
+                            - generic [ref=e638]: "91"
+                        - generic [ref=e639]: ICN
+                        - generic [ref=e640]:
+                          - generic [ref=e641]: CDM
+                          - generic [ref=e642]: LM
+                          - generic [ref=e643]: 4L 4
+                      - text:           +  +  +  
+                - generic [ref=e645]:
+                  - generic [ref=e646]:
+                    - text: 
+                    - generic [ref=e647]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e648]:
+                    - text: 
+                    - generic [ref=e649]: "Expires In: 16 Days 1 Hours"
+                  - text: 
+              - generic [ref=e650] [cursor=pointer]:
+                - generic [ref=e651]:
+                  - generic [ref=e652]:
+                    - img [ref=e653]
+                    - heading "David Beckham" [level=1] [ref=e654]
+                    - generic [ref=e655]:
+                      - button "" [ref=e656]
+                      - text: 
+                      - button "" [ref=e657]
+                      - text: 
+                  - generic [ref=e658]:
+                    - generic [ref=e659]:
+                      - generic [ref=e660]:
+                        - generic [ref=e661]: Earn a special Trophy Titans Icon David Beckham, including a 5-Match Loan!
+                        - generic [ref=e664]: 0/10 SBCs
+                      - generic [ref=e665]:
+                        - generic [ref=e666]: Group Rewards
+                        - list [ref=e667]:
+                          - listitem [ref=e668]:
+                            - generic [ref=e670]: x1 Trophy Titans ICON Beckham (Untradeable)
+                    - generic [ref=e673]:
+                      - generic [ref=e676]: Beckham
+                      - generic [ref=e677]:
+                        - generic [ref=e678]:
+                          - generic [ref=e679]: "92"
+                          - generic [ref=e680]: CM
+                          - generic [ref=e681]: 
+                          - generic [ref=e682]: 
+                        - generic [ref=e683]:
+                          - generic [ref=e684]:
+                            - generic [ref=e685]: PAC
+                            - generic [ref=e686]: "90"
+                          - generic [ref=e687]:
+                            - generic [ref=e688]: SHO
+                            - generic [ref=e689]: "92"
+                          - generic [ref=e690]:
+                            - generic [ref=e691]: PAS
+                            - generic [ref=e692]: "95"
+                          - generic [ref=e693]:
+                            - generic [ref=e694]: DRI
+                            - generic [ref=e695]: "92"
+                          - generic [ref=e696]:
+                            - generic [ref=e697]: DEF
+                            - generic [ref=e698]: "80"
+                          - generic [ref=e699]:
+                            - generic [ref=e700]: PHY
+                            - generic [ref=e701]: "85"
+                        - generic [ref=e702]: ICN
+                        - generic [ref=e703]:
+                          - generic [ref=e704]: RM
+                          - generic [ref=e705]: CAM
+                          - generic [ref=e706]: RW
+                          - generic [ref=e707]: 5L 4
+                      - text:           +  +   
+                - generic [ref=e709]:
+                  - generic [ref=e710]:
+                    - text: 
+                    - generic [ref=e711]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e712]:
+                    - text: 
+                    - generic [ref=e713]: "Expires In: 1 Hours 38 Mins"
+                  - text: 
+              - generic [ref=e714] [cursor=pointer]:
+                - generic [ref=e715]:
+                  - generic [ref=e716]:
+                    - img [ref=e717]
+                    - heading "1 of 3 82+ PL or BWSL Player Pick" [level=1] [ref=e718]
+                    - generic [ref=e719]:
+                      - button "" [ref=e720]
+                      - text: 
+                      - button "" [ref=e721]
+                      - text: 
+                  - generic [ref=e722]:
+                    - generic [ref=e723]:
+                      - generic [ref=e724]:
+                        - generic [ref=e725]: Earn 1 of 3 Rare Gold Player Items from the Premier League or Barclays WSL, rated 82 or higher.
+                        - generic [ref=e728]: 0/1 SBCs
+                      - generic [ref=e729]:
+                        - generic [ref=e730]: Group Rewards
+                        - list [ref=e731]:
+                          - listitem [ref=e732]:
+                            - generic [ref=e734]: x1 1 of 3 82+ PL/BWSL Player Pick (Untradeable)
+                    - generic [ref=e737]:
+                      - img
+                      - generic [ref=e739]: Item Pick
+                - generic [ref=e742]:
+                  - generic [ref=e743]:
+                    - text: 
+                    - generic [ref=e744]: Repeatable
+                  - text: 
+                  - generic [ref=e745]:
+                    - text: 
+                    - generic [ref=e746]: "Expires In: 1 Hours 38 Mins"
+                  - generic [ref=e747]:
+                    - text: 
+                    - generic [ref=e748]: Completed 0 times
+              - generic [ref=e749] [cursor=pointer]:
+                - generic [ref=e750]:
+                  - generic [ref=e751]:
+                    - img [ref=e752]
+                    - heading "Premium PL League Upgrade" [level=1] [ref=e753]
+                    - generic [ref=e754]:
+                      - button "" [ref=e755]
+                      - text: 
+                      - button "" [ref=e756]
+                      - text: 
+                  - generic [ref=e757]:
+                    - generic [ref=e758]:
+                      - generic [ref=e759]:
+                        - generic [ref=e760]: Earn a pack containing 8 Common Gold Player Items and 3 Rare Gold Player Items from Premier League.
+                        - generic [ref=e763]: 0/1 SBCs
+                      - generic [ref=e764]:
+                        - generic [ref=e765]: Group Rewards
+                        - list [ref=e766]:
+                          - listitem [ref=e767]:
+                            - generic [ref=e769]: x1 Premium Premier League Players Pack (Untradeable)
+                    - generic [ref=e772]:
+                      - img [ref=e773]
+                      - text: 
+                - generic [ref=e775]:
+                  - generic [ref=e776]:
+                    - text: 
+                    - generic [ref=e777]: Repeatable
+                  - text: 
+                  - generic [ref=e778]:
+                    - text: 
+                    - generic [ref=e779]: "Expires In: 1 Hours 38 Mins"
+                  - generic [ref=e780]:
+                    - text: 
+                    - generic [ref=e781]: Completed 0 times
+              - generic [ref=e782] [cursor=pointer]:
+                - generic [ref=e783]:
+                  - generic [ref=e784]:
+                    - img [ref=e785]
+                    - heading "7x 84+ PL or BWSL Upgrade" [level=1] [ref=e786]
+                    - generic [ref=e787]:
+                      - button "" [ref=e788]
+                      - text: 
+                      - button "" [ref=e789]
+                      - text: 
+                  - generic [ref=e790]:
+                    - generic [ref=e791]:
+                      - generic [ref=e792]:
+                        - generic [ref=e793]: Earn a pack containing 7 Rare Gold Player Items from the Premier League or Barclays WSL, rated 84 or higher.
+                        - generic [ref=e796]: 0/2 SBCs
+                      - generic [ref=e797]:
+                        - generic [ref=e798]: Group Rewards
+                        - list [ref=e799]:
+                          - listitem [ref=e800]:
+                            - generic [ref=e802]: x1 7x 84+ PL or BWSL Players Pack (Untradeable)
+                    - generic [ref=e805]:
+                      - img [ref=e806]
+                      - text: 
+                - generic [ref=e808]:
+                  - generic [ref=e809]:
+                    - text: 
+                    - generic [ref=e810]: "Repeatable: 1"
+                  - generic [ref=e811]:
+                    - text: 
+                    - generic [ref=e812]: 1 Hours 38 Mins
+                  - generic [ref=e813]:
+                    - text: 
+                    - generic [ref=e814]: "Expires In: 1 Hours 38 Mins"
+                  - generic [ref=e815]:
+                    - text: 
+                    - generic [ref=e816]: Completed 0 times
+              - generic [ref=e817] [cursor=pointer]:
+                - generic [ref=e818]:
+                  - generic [ref=e819]:
+                    - img [ref=e820]
+                    - heading "Kerolin Nicoli" [level=1] [ref=e821]
+                    - generic [ref=e822]:
+                      - button "" [ref=e823]
+                      - text: 
+                      - button "" [ref=e824]
+                      - text: 
+                  - generic [ref=e825]:
+                    - generic [ref=e826]:
+                      - generic [ref=e827]:
+                        - generic [ref=e828]: Earn a special TOTS Honourable Mentions Kerolin Nicoli.
+                        - generic [ref=e831]: 0/3 SBCs
+                      - generic [ref=e832]:
+                        - generic [ref=e833]: Group Rewards
+                        - list [ref=e834]:
+                          - listitem [ref=e835]:
+                            - generic [ref=e837]: x1 TOTS Honourable Mentions Kerolin Nicoli (Untradeable)
+                    - generic [ref=e840]:
+                      - generic [ref=e843]: Kerolin Nicoli
+                      - generic [ref=e844]:
+                        - generic [ref=e845]:
+                          - generic [ref=e846]: "94"
+                          - generic [ref=e847]: RM
+                          - generic [ref=e848]: 
+                          - generic [ref=e849]: 
+                        - generic [ref=e850]:
+                          - generic [ref=e851]:
+                            - generic [ref=e852]: PAC
+                            - generic [ref=e853]: "95"
+                          - generic [ref=e854]:
+                            - generic [ref=e855]: SHO
+                            - generic [ref=e856]: "91"
+                          - generic [ref=e857]:
+                            - generic [ref=e858]: PAS
+                            - generic [ref=e859]: "90"
+                          - generic [ref=e860]:
+                            - generic [ref=e861]: DRI
+                            - generic [ref=e862]: "94"
+                          - generic [ref=e863]:
+                            - generic [ref=e864]: DEF
+                            - generic [ref=e865]: "60"
+                          - generic [ref=e866]:
+                            - generic [ref=e867]: PHY
+                            - generic [ref=e868]: "91"
+                        - generic [ref=e869]: ENG 1
+                        - generic [ref=e870]:
+                          - generic [ref=e871]: RW
+                          - generic [ref=e872]: ST
+                          - generic [ref=e873]: 4L 4
+                      - text:           +  +  +  
+                - generic [ref=e875]:
+                  - generic [ref=e876]:
+                    - text: 
+                    - generic [ref=e877]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e878]:
+                    - text: 
+                    - generic [ref=e879]: "Expires In: 1 Hours 38 Mins"
+                  - text: 
+              - generic [ref=e880] [cursor=pointer]:
+                - generic [ref=e881]:
+                  - generic [ref=e882]:
+                    - img [ref=e883]
+                    - heading "TOTS Challenge 5" [level=1] [ref=e884]
+                    - generic [ref=e885]:
+                      - button "" [ref=e886]
+                      - text: 
+                      - button "" [ref=e887]
+                      - text: 
+                  - generic [ref=e888]:
+                    - generic [ref=e889]:
+                      - generic [ref=e890]:
+                        - generic [ref=e891]: Complete this challenge to earn a reward.
+                        - generic [ref=e894]: 0/1 SBCs
+                      - generic [ref=e895]:
+                        - generic [ref=e896]: Group Rewards
+                        - list [ref=e897]:
+                          - listitem [ref=e898]:
+                            - generic [ref=e900]: x1 Premium Electrum Players Pack
+                    - generic [ref=e903]:
+                      - img [ref=e904]
+                      - text: 
+                - generic [ref=e906]:
+                  - generic [ref=e907]:
+                    - text: 
+                    - generic [ref=e908]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e909]:
+                    - text: 
+                    - generic [ref=e910]: "Expires In: 1 Days 1 Hours"
+                  - text: 
+              - generic [ref=e911] [cursor=pointer]:
+                - generic [ref=e912]:
+                  - generic [ref=e913]:
+                    - img [ref=e914]
+                    - heading "FC Pro Leagues - eLibertadores" [level=1] [ref=e915]
+                    - generic [ref=e916]:
+                      - button "" [ref=e917]
+                      - text: 
+                      - button "" [ref=e918]
+                      - text: 
+                  - generic [ref=e919]:
+                    - generic [ref=e920]:
+                      - generic [ref=e921]:
+                        - generic [ref=e922]: Complete challenges to earn FC Pro Live Valentin Castellanos, Gabriel Pec, Gabriel Suazo, Arthur Chaves and an untradeable FC Pro Live Kit group reward.
+                        - generic [ref=e925]: 0/4 SBCs
+                      - generic [ref=e926]:
+                        - generic [ref=e927]: Group Rewards
+                        - list [ref=e928]:
+                          - listitem [ref=e929]:
+                            - generic [ref=e931]: x1 Gold Kit (Untradeable)
+                    - generic [ref=e934]:
+                      - generic [ref=e935]:
+                        - img
+                        - img
+                      - img
+                      - generic [ref=e936]: FC Pro 26
+                      - generic [ref=e938]: Home Kit
+                      - generic [ref=e939]: 
+                - generic [ref=e940]:
+                  - generic [ref=e941]:
+                    - text: 
+                    - generic [ref=e942]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e943]:
+                    - text: 
+                    - generic [ref=e944]: "Expires In: 1 Days 1 Hours"
+                  - text: 
+              - generic [ref=e945] [cursor=pointer]:
+                - generic [ref=e946]:
+                  - generic [ref=e947]:
+                    - img [ref=e948]
+                    - heading "1 of 3 88+ Encore Icon Player Pick" [level=1] [ref=e949]
+                    - generic [ref=e950]:
+                      - button "" [ref=e951]
+                      - text: 
+                      - button "" [ref=e952]
+                      - text: 
+                  - generic [ref=e953]:
+                    - generic [ref=e954]:
+                      - generic [ref=e955]:
+                        - generic [ref=e956]: Earn 1 of 3 Winter Wildcards, Champion ICON, Time Warp, TOTY, Future Stars or FUT Birthday Icon Player Items, rated 88 or higher.
+                        - generic [ref=e959]: 0/6 SBCs
+                      - generic [ref=e960]:
+                        - generic [ref=e961]: Group Rewards
+                        - list [ref=e962]:
+                          - listitem [ref=e963]:
+                            - generic [ref=e965]: x1 1 of 3 88+ Encore Icon Player Pick (Untradeable)
+                    - generic [ref=e968]:
+                      - img
+                      - generic [ref=e970]: Item Pick
+                - generic [ref=e973]:
+                  - generic [ref=e974]:
+                    - text: 
+                    - generic [ref=e975]: "Repeatable: 3"
+                  - generic [ref=e976]:
+                    - text: 
+                    - generic [ref=e977]: 1 Days 1 Hours
+                  - generic [ref=e978]:
+                    - text: 
+                    - generic [ref=e979]: "Expires In: 2 Days 1 Hours"
+                  - generic [ref=e980]:
+                    - text: 
+                    - generic [ref=e981]: Completed 0 times
+              - generic [ref=e982] [cursor=pointer]:
+                - generic [ref=e983]:
+                  - generic [ref=e984]:
+                    - img [ref=e985]
+                    - heading "Domenico Berardi" [level=1] [ref=e986]
+                    - generic [ref=e987]:
+                      - button "" [ref=e988]
+                      - text: 
+                      - button "" [ref=e989]
+                      - text: 
+                  - generic [ref=e990]:
+                    - generic [ref=e991]:
+                      - generic [ref=e992]:
+                        - generic [ref=e993]: Earn a special TOTS Honourable Mentions Domenico Berardi.
+                        - generic [ref=e996]: 0/5 SBCs
+                      - generic [ref=e997]:
+                        - generic [ref=e998]: Group Rewards
+                        - list [ref=e999]:
+                          - listitem [ref=e1000]:
+                            - generic [ref=e1002]: x1 TOTS Honourable Mentions Berardi (Untradeable)
+                    - generic [ref=e1005]:
+                      - generic [ref=e1008]: Berardi
+                      - generic [ref=e1009]:
+                        - generic [ref=e1010]:
+                          - generic [ref=e1011]: "92"
+                          - generic [ref=e1012]: RW
+                          - generic [ref=e1013]: 
+                          - generic [ref=e1014]: 
+                        - generic [ref=e1015]:
+                          - generic [ref=e1016]:
+                            - generic [ref=e1017]: PAC
+                            - generic [ref=e1018]: "94"
+                          - generic [ref=e1019]:
+                            - generic [ref=e1020]: SHO
+                            - generic [ref=e1021]: "93"
+                          - generic [ref=e1022]:
+                            - generic [ref=e1023]: PAS
+                            - generic [ref=e1024]: "91"
+                          - generic [ref=e1025]:
+                            - generic [ref=e1026]: DRI
+                            - generic [ref=e1027]: "93"
+                          - generic [ref=e1028]:
+                            - generic [ref=e1029]: DEF
+                            - generic [ref=e1030]: "50"
+                          - generic [ref=e1031]:
+                            - generic [ref=e1032]: PHY
+                            - generic [ref=e1033]: "88"
+                        - generic [ref=e1034]: ITA 1
+                        - generic [ref=e1035]:
+                          - generic [ref=e1036]: RM
+                          - generic [ref=e1037]: 4R 4
+                      - text:           +  +  +  
+                - generic [ref=e1039]:
+                  - generic [ref=e1040]:
+                    - text: 
+                    - generic [ref=e1041]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e1042]:
+                    - text: 
+                    - generic [ref=e1043]: "Expires In: 2 Days 1 Hours"
+                  - text: 
+              - generic [ref=e1044] [cursor=pointer]:
+                - generic [ref=e1045]:
+                  - generic [ref=e1046]:
+                    - img [ref=e1047]
+                    - heading "1 of 4 81+ Player Pick" [level=1] [ref=e1048]
+                    - generic [ref=e1049]:
+                      - button "" [ref=e1050]
+                      - text: 
+                      - button "" [ref=e1051]
+                      - text: 
+                  - generic [ref=e1052]:
+                    - generic [ref=e1053]:
+                      - generic [ref=e1054]:
+                        - generic [ref=e1055]: Earn 1 of 4 Rare Gold Player Items, rated 81 or higher.
+                        - generic [ref=e1058]: 0/1 SBCs
+                      - generic [ref=e1059]:
+                        - generic [ref=e1060]: Group Rewards
+                        - list [ref=e1061]:
+                          - listitem [ref=e1062]:
+                            - generic [ref=e1064]: x1 1 of 4 81+ Rare Gold Players (Untradeable)
+                    - generic [ref=e1067]:
+                      - img
+                      - generic [ref=e1069]: Item Pick
+                - generic [ref=e1072]:
+                  - generic [ref=e1073]:
+                    - text: 
+                    - generic [ref=e1074]: Repeatable
+                  - text: 
+                  - generic [ref=e1075]:
+                    - text: 
+                    - generic [ref=e1076]: "Expires In: 3 Days 1 Hours"
+                  - generic [ref=e1077]:
+                    - text: 
+                    - generic [ref=e1078]: Completed 34 times
+              - generic [ref=e1079] [cursor=pointer]:
+                - generic [ref=e1080]:
+                  - generic [ref=e1081]:
+                    - img [ref=e1082]
+                    - heading "Liga F POTM March" [level=1] [ref=e1083]
+                    - generic [ref=e1084]:
+                      - button "" [ref=e1085]
+                      - text: 
+                      - button "" [ref=e1086]
+                      - text: 
+                  - generic [ref=e1087]:
+                    - generic [ref=e1088]:
+                      - generic [ref=e1089]:
+                        - generic [ref=e1090]: Earn the Liga F Player of the Month for March.
+                        - generic [ref=e1093]: 0/3 SBCs
+                      - generic [ref=e1094]:
+                        - generic [ref=e1095]: Group Rewards
+                        - list [ref=e1096]:
+                          - listitem [ref=e1097]:
+                            - generic [ref=e1099]: x1 POTM LIGA F Amaiur Sarriegi (Untradeable)
+                    - generic [ref=e1102]:
+                      - generic [ref=e1105]: Amaiur Sarriegi
+                      - generic [ref=e1106]:
+                        - generic [ref=e1107]:
+                          - generic [ref=e1108]: "89"
+                          - generic [ref=e1109]: ST
+                          - generic [ref=e1110]: 
+                          - generic [ref=e1111]: 
+                        - generic [ref=e1112]:
+                          - generic [ref=e1113]:
+                            - generic [ref=e1114]: PAC
+                            - generic [ref=e1115]: "94"
+                          - generic [ref=e1116]:
+                            - generic [ref=e1117]: SHO
+                            - generic [ref=e1118]: "88"
+                          - generic [ref=e1119]:
+                            - generic [ref=e1120]: PAS
+                            - generic [ref=e1121]: "86"
+                          - generic [ref=e1122]:
+                            - generic [ref=e1123]: DRI
+                            - generic [ref=e1124]: "92"
+                          - generic [ref=e1125]:
+                            - generic [ref=e1126]: DEF
+                            - generic [ref=e1127]: "56"
+                          - generic [ref=e1128]:
+                            - generic [ref=e1129]: PHY
+                            - generic [ref=e1130]: "89"
+                        - generic [ref=e1131]: ESP 1
+                        - generic [ref=e1132]:
+                          - generic [ref=e1133]: RM
+                          - generic [ref=e1134]: RW
+                          - generic [ref=e1135]: LW
+                          - generic [ref=e1136]: 4L 4
+                      - text:           +  +   
+                - generic [ref=e1138]:
+                  - generic [ref=e1139]:
+                    - text: 
+                    - generic [ref=e1140]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e1141]:
+                    - text: 
+                    - generic [ref=e1142]: "Expires In: 3 Days 2 Hours"
+                  - text: 
+              - generic [ref=e1143] [cursor=pointer]:
+                - generic [ref=e1144]:
+                  - generic [ref=e1145]:
+                    - img [ref=e1146]
+                    - heading "3x 85+ Upgrade" [level=1] [ref=e1147]
+                    - generic [ref=e1148]:
+                      - button "" [ref=e1149]
+                      - text: 
+                      - button "" [ref=e1150]
+                      - text: 
+                  - generic [ref=e1151]:
+                    - generic [ref=e1152]:
+                      - generic [ref=e1153]:
+                        - generic [ref=e1154]: Earn a pack containing 3 Rare Gold Player Items, rated 85 or higher.
+                        - generic [ref=e1157]: 0/2 SBCs
+                      - generic [ref=e1158]:
+                        - generic [ref=e1159]: Group Rewards
+                        - list [ref=e1160]:
+                          - listitem [ref=e1161]:
+                            - generic [ref=e1163]: x1 3x 85+ Rare Gold Players Pack (Untradeable)
+                    - generic [ref=e1166]:
+                      - img [ref=e1167]
+                      - text: 
+                - generic [ref=e1169]:
+                  - generic [ref=e1170]:
+                    - text: 
+                    - generic [ref=e1171]: "Repeatable: 3"
+                  - generic [ref=e1172]:
+                    - text: 
+                    - generic [ref=e1173]: 1 Hours 38 Mins
+                  - generic [ref=e1174]:
+                    - text: 
+                    - generic [ref=e1175]: "Expires In: 4 Days 1 Hours"
+                  - generic [ref=e1176]:
+                    - text: 
+                    - generic [ref=e1177]: Completed 0 times
+              - generic [ref=e1178] [cursor=pointer]:
+                - generic [ref=e1179]:
+                  - generic [ref=e1180]:
+                    - img [ref=e1181]
+                    - heading "EFL YPOTS Winners" [level=1] [ref=e1182]
+                    - generic [ref=e1183]:
+                      - button "" [ref=e1184]
+                      - text: 
+                      - button "" [ref=e1185]
+                      - text: 
+                  - generic [ref=e1186]:
+                    - generic [ref=e1187]:
+                      - generic [ref=e1188]:
+                        - generic [ref=e1189]: Complete challenges to earn TOTS HM Daniel Kanu, Dom Ballard, Jordan James.
+                        - generic [ref=e1192]: 0/2 SBCs
+                      - generic [ref=e1193]:
+                        - generic [ref=e1194]: Group Rewards
+                        - list [ref=e1195]:
+                          - listitem [ref=e1196]:
+                            - generic [ref=e1198]: x1 TOTS Honourable Mentions Kanu (Untradeable)
+                    - generic [ref=e1201]:
+                      - generic [ref=e1204]: Kanu
+                      - generic [ref=e1205]:
+                        - generic [ref=e1206]:
+                          - generic [ref=e1207]: "92"
+                          - generic [ref=e1208]: ST
+                          - generic [ref=e1209]: 
+                          - generic [ref=e1210]: 
+                        - generic [ref=e1211]:
+                          - generic [ref=e1212]:
+                            - generic [ref=e1213]: PAC
+                            - generic [ref=e1214]: "90"
+                          - generic [ref=e1215]:
+                            - generic [ref=e1216]: SHO
+                            - generic [ref=e1217]: "92"
+                          - generic [ref=e1218]:
+                            - generic [ref=e1219]: PAS
+                            - generic [ref=e1220]: "83"
+                          - generic [ref=e1221]:
+                            - generic [ref=e1222]: DRI
+                            - generic [ref=e1223]: "92"
+                          - generic [ref=e1224]:
+                            - generic [ref=e1225]: DEF
+                            - generic [ref=e1226]: "60"
+                          - generic [ref=e1227]:
+                            - generic [ref=e1228]: PHY
+                            - generic [ref=e1229]: "88"
+                        - generic [ref=e1230]: ENG 4
+                        - generic [ref=e1232]: 4L 4
+                      - text:           +  +  +  
+                - generic [ref=e1234]:
+                  - generic [ref=e1235]:
+                    - text: 
+                    - generic [ref=e1236]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e1237]:
+                    - text: 
+                    - generic [ref=e1238]: "Expires In: 4 Days 1 Hours"
+                  - text: 
+              - generic [ref=e1239] [cursor=pointer]:
+                - generic [ref=e1240]:
+                  - generic [ref=e1241]:
+                    - img [ref=e1242]
+                    - heading "Danny Welbeck" [level=1] [ref=e1243]
+                    - generic [ref=e1244]:
+                      - button "" [ref=e1245]
+                      - text: 
+                      - button "" [ref=e1246]
+                      - text: 
+                  - generic [ref=e1247]:
+                    - generic [ref=e1248]:
+                      - generic [ref=e1249]:
+                        - generic [ref=e1250]: Earn a special TOTS Honourable Mentions Danny Welbeck.
+                        - generic [ref=e1253]: 0/2 SBCs
+                      - generic [ref=e1254]:
+                        - generic [ref=e1255]: Group Rewards
+                        - list [ref=e1256]:
+                          - listitem [ref=e1257]:
+                            - generic [ref=e1259]: x1 TOTS Honourable Mentions Welbeck (Untradeable)
+                    - generic [ref=e1262]:
+                      - generic [ref=e1265]: Welbeck
+                      - generic [ref=e1266]:
+                        - generic [ref=e1267]:
+                          - generic [ref=e1268]: "92"
+                          - generic [ref=e1269]: ST
+                          - generic [ref=e1270]: 
+                          - generic [ref=e1271]: 
+                        - generic [ref=e1272]:
+                          - generic [ref=e1273]:
+                            - generic [ref=e1274]: PAC
+                            - generic [ref=e1275]: "90"
+                          - generic [ref=e1276]:
+                            - generic [ref=e1277]: SHO
+                            - generic [ref=e1278]: "93"
+                          - generic [ref=e1279]:
+                            - generic [ref=e1280]: PAS
+                            - generic [ref=e1281]: "89"
+                          - generic [ref=e1282]:
+                            - generic [ref=e1283]: DRI
+                            - generic [ref=e1284]: "93"
+                          - generic [ref=e1285]:
+                            - generic [ref=e1286]: DEF
+                            - generic [ref=e1287]: "60"
+                          - generic [ref=e1288]:
+                            - generic [ref=e1289]: PHY
+                            - generic [ref=e1290]: "92"
+                        - generic [ref=e1291]: ENG 1
+                        - generic [ref=e1293]: 4L 5
+                      - text:           +  +  +  
+                - generic [ref=e1295]:
+                  - generic [ref=e1296]:
+                    - text: 
+                    - generic [ref=e1297]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e1298]:
+                    - text: 
+                    - generic [ref=e1299]: "Expires In: 5 Days 1 Hours"
+                  - text: 
+              - generic [ref=e1300] [cursor=pointer]:
+                - generic [ref=e1301]:
+                  - generic [ref=e1302]:
+                    - img [ref=e1303]
+                    - heading "Marquee Matchups" [level=1] [ref=e1304]
+                    - generic [ref=e1305]:
+                      - button "" [ref=e1306]
+                      - text: 
+                      - button "" [ref=e1307]
+                      - text: 
+                  - generic [ref=e1308]:
+                    - generic [ref=e1309]:
+                      - generic [ref=e1310]:
+                        - generic [ref=e1311]: Complete challenges themed around this week's key matchups.
+                        - generic [ref=e1314]: 0/4 SBCs
+                      - generic [ref=e1315]:
+                        - generic [ref=e1316]: Group Rewards
+                        - list [ref=e1317]:
+                          - listitem [ref=e1318]:
+                            - generic [ref=e1320]: x1 Rare Electrum Players Pack
+                    - generic [ref=e1323]:
+                      - img [ref=e1324]
+                      - text: 
+                - generic [ref=e1326]:
+                  - generic [ref=e1327]:
+                    - text: 
+                    - generic [ref=e1328]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e1329]:
+                    - text: 
+                    - generic [ref=e1330]: "Expires In: 6 Days 1 Hours"
+                  - text: 
+              - generic [ref=e1331] [cursor=pointer]:
+                - generic [ref=e1332]:
+                  - generic [ref=e1333]:
+                    - img [ref=e1334]
+                    - heading "Thomas Müller" [level=1] [ref=e1335]
+                    - generic [ref=e1336]:
+                      - button "" [ref=e1337]
+                      - text: 
+                      - button "" [ref=e1338]
+                      - text: 
+                  - generic [ref=e1339]:
+                    - generic [ref=e1340]:
+                      - generic [ref=e1341]:
+                        - generic [ref=e1342]: Earn a special TOTS Honourable Mentions Thomas Müller.
+                        - generic [ref=e1345]: 0/4 SBCs
+                      - generic [ref=e1346]:
+                        - generic [ref=e1347]: Group Rewards
+                        - list [ref=e1348]:
+                          - listitem [ref=e1349]:
+                            - generic [ref=e1351]: x1 TOTS Honourable Mentions Müller (Untradeable)
+                    - generic [ref=e1354]:
+                      - generic [ref=e1357]: Müller
+                      - generic [ref=e1358]:
+                        - generic [ref=e1359]:
+                          - generic [ref=e1360]: "92"
+                          - generic [ref=e1361]: CAM
+                          - generic [ref=e1362]: 
+                          - generic [ref=e1363]: 
+                        - generic [ref=e1364]:
+                          - generic [ref=e1365]:
+                            - generic [ref=e1366]: PAC
+                            - generic [ref=e1367]: "91"
+                          - generic [ref=e1368]:
+                            - generic [ref=e1369]: SHO
+                            - generic [ref=e1370]: "94"
+                          - generic [ref=e1371]:
+                            - generic [ref=e1372]: PAS
+                            - generic [ref=e1373]: "93"
+                          - generic [ref=e1374]:
+                            - generic [ref=e1375]: DRI
+                            - generic [ref=e1376]: "92"
+                          - generic [ref=e1377]:
+                            - generic [ref=e1378]: DEF
+                            - generic [ref=e1379]: "70"
+                          - generic [ref=e1380]:
+                            - generic [ref=e1381]: PHY
+                            - generic [ref=e1382]: "85"
+                        - generic [ref=e1383]: MLS
+                        - generic [ref=e1384]:
+                          - generic [ref=e1385]: RM
+                          - generic [ref=e1386]: ST
+                          - generic [ref=e1387]: 4L 4
+                      - text:           +  +  +  
+                - generic [ref=e1389]:
+                  - generic [ref=e1390]:
+                    - text: 
+                    - generic [ref=e1391]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e1392]:
+                    - text: 
+                    - generic [ref=e1393]: "Expires In: 6 Days 1 Hours"
+                  - text: 
+              - generic [ref=e1394] [cursor=pointer]:
+                - generic [ref=e1395]:
+                  - generic [ref=e1396]:
+                    - img [ref=e1397]
+                    - heading "Alessia Russo" [level=1] [ref=e1398]
+                    - generic [ref=e1399]:
+                      - button "" [ref=e1400]
+                      - text: 
+                      - button "" [ref=e1401]
+                      - text: 
+                  - generic [ref=e1402]:
+                    - generic [ref=e1403]:
+                      - generic [ref=e1404]:
+                        - generic [ref=e1405]: Earn a special TOTS Honourable Mentions Alessia Russo
+                        - generic [ref=e1408]: 0/3 SBCs
+                      - generic [ref=e1409]:
+                        - generic [ref=e1410]: Group Rewards
+                        - list [ref=e1411]:
+                          - listitem [ref=e1412]:
+                            - generic [ref=e1414]: x1 TOTS Honourable Mentions Russo (Untradeable)
+                    - generic [ref=e1417]:
+                      - generic [ref=e1420]: Russo
+                      - generic [ref=e1421]:
+                        - generic [ref=e1422]:
+                          - generic [ref=e1423]: "93"
+                          - generic [ref=e1424]: ST
+                          - generic [ref=e1425]: 
+                          - generic [ref=e1426]: 
+                        - generic [ref=e1427]:
+                          - generic [ref=e1428]:
+                            - generic [ref=e1429]: PAC
+                            - generic [ref=e1430]: "90"
+                          - generic [ref=e1431]:
+                            - generic [ref=e1432]: SHO
+                            - generic [ref=e1433]: "93"
+                          - generic [ref=e1434]:
+                            - generic [ref=e1435]: PAS
+                            - generic [ref=e1436]: "83"
+                          - generic [ref=e1437]:
+                            - generic [ref=e1438]: DRI
+                            - generic [ref=e1439]: "94"
+                          - generic [ref=e1440]:
+                            - generic [ref=e1441]: DEF
+                            - generic [ref=e1442]: "45"
+                          - generic [ref=e1443]:
+                            - generic [ref=e1444]: PHY
+                            - generic [ref=e1445]: "84"
+                        - generic [ref=e1446]: ENG 1
+                        - generic [ref=e1447]:
+                          - generic [ref=e1448]: CM
+                          - generic [ref=e1449]: CAM
+                          - generic [ref=e1450]: 5L 4
+                      - text:           +  +  +  
+                - generic [ref=e1452]:
+                  - generic [ref=e1453]:
+                    - text: 
+                    - generic [ref=e1454]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e1455]:
+                    - text: 
+                    - generic [ref=e1456]: "Expires In: 6 Days 1 Hours"
+                  - text: 
+              - generic [ref=e1457] [cursor=pointer]:
+                - generic [ref=e1458]:
+                  - generic [ref=e1459]:
+                    - img [ref=e1460]
+                    - heading "Marco Reus" [level=1] [ref=e1461]
+                    - generic [ref=e1462]:
+                      - button "" [ref=e1463]
+                      - text: 
+                      - button "" [ref=e1464]
+                      - text: 
+                  - generic [ref=e1465]:
+                    - generic [ref=e1466]:
+                      - generic [ref=e1467]:
+                        - generic [ref=e1468]: Earn a special TOTS Honourable Mentions Marco Reus.
+                        - generic [ref=e1471]: 0/9 SBCs
+                      - generic [ref=e1472]:
+                        - generic [ref=e1473]: Group Rewards
+                        - list [ref=e1474]:
+                          - listitem [ref=e1475]:
+                            - generic [ref=e1477]: x1 TOTS Honourable Mentions Reus (Untradeable)
+                    - generic [ref=e1480]:
+                      - generic [ref=e1483]: Reus
+                      - generic [ref=e1484]:
+                        - generic [ref=e1485]:
+                          - generic [ref=e1486]: "93"
+                          - generic [ref=e1487]: CAM
+                          - generic [ref=e1488]: 
+                          - generic [ref=e1489]: 
+                        - generic [ref=e1490]:
+                          - generic [ref=e1491]:
+                            - generic [ref=e1492]: PAC
+                            - generic [ref=e1493]: "92"
+                          - generic [ref=e1494]:
+                            - generic [ref=e1495]: SHO
+                            - generic [ref=e1496]: "93"
+                          - generic [ref=e1497]:
+                            - generic [ref=e1498]: PAS
+                            - generic [ref=e1499]: "91"
+                          - generic [ref=e1500]:
+                            - generic [ref=e1501]: DRI
+                            - generic [ref=e1502]: "94"
+                          - generic [ref=e1503]:
+                            - generic [ref=e1504]: DEF
+                            - generic [ref=e1505]: "68"
+                          - generic [ref=e1506]:
+                            - generic [ref=e1507]: PHY
+                            - generic [ref=e1508]: "80"
+                        - generic [ref=e1509]: MLS
+                        - generic [ref=e1510]:
+                          - generic [ref=e1511]: CM
+                          - generic [ref=e1512]: ST
+                          - generic [ref=e1513]: 4L 5
+                      - text:           +  +  +  
+                - generic [ref=e1515]:
+                  - generic [ref=e1516]:
+                    - text: 
+                    - generic [ref=e1517]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e1518]:
+                    - text: 
+                    - generic [ref=e1519]: "Expires In: 8 Days 1 Hours"
+                  - text: 
+              - generic [ref=e1520] [cursor=pointer]:
+                - generic [ref=e1521]:
+                  - generic [ref=e1522]:
+                    - img [ref=e1523]
+                    - heading "Moisés Caicedo" [level=1] [ref=e1524]
+                    - generic [ref=e1525]:
+                      - button "" [ref=e1526]
+                      - text: 
+                      - button "" [ref=e1527]
+                      - text: 
+                  - generic [ref=e1528]:
+                    - generic [ref=e1529]:
+                      - generic [ref=e1530]:
+                        - generic [ref=e1531]: Earn a special TOTS Honourable Mentions Moisés Caicedo.
+                        - generic [ref=e1534]: 0/5 SBCs
+                      - generic [ref=e1535]:
+                        - generic [ref=e1536]: Group Rewards
+                        - list [ref=e1537]:
+                          - listitem [ref=e1538]:
+                            - generic [ref=e1540]: x1 TOTS Honourable Mentions Caicedo (Untradeable)
+                    - generic [ref=e1543]:
+                      - generic [ref=e1546]: Caicedo
+                      - generic [ref=e1547]:
+                        - generic [ref=e1548]:
+                          - generic [ref=e1549]: "93"
+                          - generic [ref=e1550]: CDM
+                          - generic [ref=e1551]: 
+                          - generic [ref=e1552]: 
+                        - generic [ref=e1553]:
+                          - generic [ref=e1554]:
+                            - generic [ref=e1555]: PAC
+                            - generic [ref=e1556]: "87"
+                          - generic [ref=e1557]:
+                            - generic [ref=e1558]: SHO
+                            - generic [ref=e1559]: "80"
+                          - generic [ref=e1560]:
+                            - generic [ref=e1561]: PAS
+                            - generic [ref=e1562]: "87"
+                          - generic [ref=e1563]:
+                            - generic [ref=e1564]: DRI
+                            - generic [ref=e1565]: "88"
+                          - generic [ref=e1566]:
+                            - generic [ref=e1567]: DEF
+                            - generic [ref=e1568]: "93"
+                          - generic [ref=e1569]:
+                            - generic [ref=e1570]: PHY
+                            - generic [ref=e1571]: "90"
+                        - generic [ref=e1572]: ENG 1
+                        - generic [ref=e1573]:
+                          - generic [ref=e1574]: CM
+                          - generic [ref=e1575]: 4L 5
+                      - text:           +  +  +  
+                - generic [ref=e1577]:
+                  - generic [ref=e1578]:
+                    - text: 
+                    - generic [ref=e1579]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e1580]:
+                    - text: 
+                    - generic [ref=e1581]: "Expires In: 8 Days 1 Hours"
+                  - text: 
+              - generic [ref=e1582] [cursor=pointer]:
+                - generic [ref=e1583]:
+                  - generic [ref=e1584]:
+                    - img [ref=e1585]
+                    - heading "Batistuta" [level=1] [ref=e1586]
+                    - generic [ref=e1587]:
+                      - button "" [ref=e1588]
+                      - text: 
+                      - button "" [ref=e1589]
+                      - text: 
+                  - generic [ref=e1590]:
+                    - generic [ref=e1591]:
+                      - generic [ref=e1592]:
+                        - generic [ref=e1593]: Earn a special FUT Birthday Icon Batistuta.
+                        - generic [ref=e1596]: 0/12 SBCs
+                      - generic [ref=e1597]:
+                        - generic [ref=e1598]: Group Rewards
+                        - list [ref=e1599]:
+                          - listitem [ref=e1600]:
+                            - generic [ref=e1602]: x1 FUT Birthday ICON Batistuta (Untradeable)
+                    - generic [ref=e1605]:
+                      - generic [ref=e1608]: Batistuta
+                      - generic [ref=e1609]:
+                        - generic [ref=e1610]:
+                          - generic [ref=e1611]: "92"
+                          - generic [ref=e1612]: ST
+                          - generic [ref=e1613]: 
+                          - generic [ref=e1614]: 
+                        - generic [ref=e1615]:
+                          - generic [ref=e1616]:
+                            - generic [ref=e1617]: PAC
+                            - generic [ref=e1618]: "90"
+                          - generic [ref=e1619]:
+                            - generic [ref=e1620]: SHO
+                            - generic [ref=e1621]: "95"
+                          - generic [ref=e1622]:
+                            - generic [ref=e1623]: PAS
+                            - generic [ref=e1624]: "85"
+                          - generic [ref=e1625]:
+                            - generic [ref=e1626]: DRI
+                            - generic [ref=e1627]: "88"
+                          - generic [ref=e1628]:
+                            - generic [ref=e1629]: DEF
+                            - generic [ref=e1630]: "43"
+                          - generic [ref=e1631]:
+                            - generic [ref=e1632]: PHY
+                            - generic [ref=e1633]: "85"
+                        - generic [ref=e1634]: ICN
+                        - generic [ref=e1635]:
+                          - generic [ref=e1636]: CAM
+                          - generic [ref=e1637]: 5L 5
+                      - text:           +  +   
+                - generic [ref=e1639]:
+                  - generic [ref=e1640]:
+                    - text: 
+                    - generic [ref=e1641]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e1642]:
+                    - text: 
+                    - generic [ref=e1643]: "Expires In: 9 Days 1 Hours"
+                  - text: 
+              - generic [ref=e1644] [cursor=pointer]:
+                - generic [ref=e1645]:
+                  - generic [ref=e1646]:
+                    - img [ref=e1647]
+                    - heading "89+ Encore Icon Upgrade" [level=1] [ref=e1648]
+                    - generic [ref=e1649]:
+                      - button "" [ref=e1650]
+                      - text: 
+                      - button "" [ref=e1651]
+                      - text: 
+                  - generic [ref=e1652]:
+                    - generic [ref=e1653]:
+                      - generic [ref=e1654]:
+                        - generic [ref=e1655]: Earn a pack containing 1 Time Warp, TOTY, Future Stars, FUT Birthday or Trophy Titans Icon Player Item, rated 89 or higher.
+                        - generic [ref=e1658]: 0/3 SBCs
+                      - generic [ref=e1659]:
+                        - generic [ref=e1660]: Group Rewards
+                        - list [ref=e1661]:
+                          - listitem [ref=e1662]:
+                            - generic [ref=e1664]: x1 89+ Encore Icon Player Pack (Untradeable)
+                    - generic [ref=e1667]:
+                      - img [ref=e1668]
+                      - text: 
+                - generic [ref=e1670]:
+                  - generic [ref=e1671]:
+                    - text: 
+                    - generic [ref=e1672]: "Repeatable: 3"
+                  - generic [ref=e1673]:
+                    - text: 
+                    - generic [ref=e1674]: 1 Days 1 Hours
+                  - generic [ref=e1675]:
+                    - text: 
+                    - generic [ref=e1676]: "Expires In: 9 Days 1 Hours"
+                  - generic [ref=e1677]:
+                    - text: 
+                    - generic [ref=e1678]: Completed 0 times
+              - generic [ref=e1679] [cursor=pointer]:
+                - generic [ref=e1680]:
+                  - generic [ref=e1681]:
+                    - img [ref=e1682]
+                    - heading "Nico O'Reilly" [level=1] [ref=e1683]
+                    - generic [ref=e1684]:
+                      - button "" [ref=e1685]
+                      - text: 
+                      - button "" [ref=e1686]
+                      - text: 
+                  - generic [ref=e1687]:
+                    - generic [ref=e1688]:
+                      - generic [ref=e1689]:
+                        - generic [ref=e1690]: Earn a special TOTS Breakthrough Nico O'Reilly.
+                        - generic [ref=e1693]: 0/5 SBCs
+                      - generic [ref=e1694]:
+                        - generic [ref=e1695]: Group Rewards
+                        - list [ref=e1696]:
+                          - listitem [ref=e1697]:
+                            - generic [ref=e1699]: x1 TOTS Breakthrough O'Reilly (Untradeable)
+                    - generic [ref=e1702]:
+                      - generic [ref=e1705]: O'Reilly
+                      - generic [ref=e1706]:
+                        - generic [ref=e1707]:
+                          - generic [ref=e1708]: "92"
+                          - generic [ref=e1709]: LB
+                          - generic [ref=e1710]: 
+                          - generic [ref=e1711]: 
+                        - generic [ref=e1712]:
+                          - generic [ref=e1713]:
+                            - generic [ref=e1714]: PAC
+                            - generic [ref=e1715]: "94"
+                          - generic [ref=e1716]:
+                            - generic [ref=e1717]: SHO
+                            - generic [ref=e1718]: "87"
+                          - generic [ref=e1719]:
+                            - generic [ref=e1720]: PAS
+                            - generic [ref=e1721]: "91"
+                          - generic [ref=e1722]:
+                            - generic [ref=e1723]: DRI
+                            - generic [ref=e1724]: "92"
+                          - generic [ref=e1725]:
+                            - generic [ref=e1726]: DEF
+                            - generic [ref=e1727]: "91"
+                          - generic [ref=e1728]:
+                            - generic [ref=e1729]: PHY
+                            - generic [ref=e1730]: "90"
+                        - generic [ref=e1731]: ENG 1
+                        - generic [ref=e1732]:
+                          - generic [ref=e1733]: CM
+                          - generic [ref=e1734]: CAM
+                          - generic [ref=e1735]: 4R 4
+                      - text:           +  +  +  
+                - generic [ref=e1737]:
+                  - generic [ref=e1738]:
+                    - text: 
+                    - generic [ref=e1739]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e1740]:
+                    - text: 
+                    - generic [ref=e1741]: "Expires In: 10 Days 1 Hours"
+                  - text: 
+              - generic [ref=e1742] [cursor=pointer]:
+                - generic [ref=e1743]:
+                  - generic [ref=e1744]:
+                    - img [ref=e1745]
+                    - heading "Ligue 1 POTM March" [level=1] [ref=e1746]
+                    - generic [ref=e1747]:
+                      - button "" [ref=e1748]
+                      - text: 
+                      - button "" [ref=e1749]
+                      - text: 
+                  - generic [ref=e1750]:
+                    - generic [ref=e1751]:
+                      - generic [ref=e1752]:
+                        - generic [ref=e1753]: Earn the Ligue 1 Player of the Month for March.
+                        - generic [ref=e1756]: 0/3 SBCs
+                      - generic [ref=e1757]:
+                        - generic [ref=e1758]: Group Rewards
+                        - list [ref=e1759]:
+                          - listitem [ref=e1760]:
+                            - generic [ref=e1762]: x1 POTM Ligue 1 Thauvin (Untradeable)
+                    - generic [ref=e1765]:
+                      - generic [ref=e1768]: Thauvin
+                      - generic [ref=e1769]:
+                        - generic [ref=e1770]:
+                          - generic [ref=e1771]: "88"
+                          - generic [ref=e1772]: CAM
+                          - generic [ref=e1773]: 
+                          - generic [ref=e1774]: 
+                        - generic [ref=e1775]:
+                          - generic [ref=e1776]:
+                            - generic [ref=e1777]: PAC
+                            - generic [ref=e1778]: "88"
+                          - generic [ref=e1779]:
+                            - generic [ref=e1780]: SHO
+                            - generic [ref=e1781]: "91"
+                          - generic [ref=e1782]:
+                            - generic [ref=e1783]: PAS
+                            - generic [ref=e1784]: "91"
+                          - generic [ref=e1785]:
+                            - generic [ref=e1786]: DRI
+                            - generic [ref=e1787]: "92"
+                          - generic [ref=e1788]:
+                            - generic [ref=e1789]: DEF
+                            - generic [ref=e1790]: "58"
+                          - generic [ref=e1791]:
+                            - generic [ref=e1792]: PHY
+                            - generic [ref=e1793]: "80"
+                        - generic [ref=e1794]: FRA 1
+                        - generic [ref=e1795]:
+                          - generic [ref=e1796]: ST
+                          - generic [ref=e1797]: 4R 4
+                      - text:           +  +   
+                - generic [ref=e1799]:
+                  - generic [ref=e1800]:
+                    - text: 
+                    - generic [ref=e1801]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e1802]:
+                    - text: 
+                    - generic [ref=e1803]: "Expires In: 12 Days 1 Hours"
+                  - text: 
+              - generic [ref=e1804] [cursor=pointer]:
+                - generic [ref=e1805]:
+                  - generic [ref=e1806]:
+                    - img [ref=e1807]
+                    - heading "14x 83+ Upgrade" [level=1] [ref=e1808]
+                    - generic [ref=e1809]:
+                      - button "" [ref=e1810]
+                      - text: 
+                      - button "" [ref=e1811]
+                      - text: 
+                  - generic [ref=e1812]:
+                    - generic [ref=e1813]:
+                      - generic [ref=e1814]:
+                        - generic [ref=e1815]: Earn a pack containing 14 Rare Gold Player Items, rated 83 or higher.
+                        - generic [ref=e1818]: 0/1 SBCs
+                      - generic [ref=e1819]:
+                        - generic [ref=e1820]: Group Rewards
+                        - list [ref=e1821]:
+                          - listitem [ref=e1822]:
+                            - generic [ref=e1824]: x1 14x 83+ Rare Gold Players Pack (Untradeable)
+                    - generic [ref=e1827]:
+                      - img [ref=e1828]
+                      - text: 
+                - generic [ref=e1830]:
+                  - generic [ref=e1831]:
+                    - text: 
+                    - generic [ref=e1832]: "Repeatable: 2"
+                  - generic [ref=e1833]:
+                    - text: 
+                    - generic [ref=e1834]: 1 Hours 38 Mins
+                  - generic [ref=e1835]:
+                    - text: 
+                    - generic [ref=e1836]: "Expires In: 14 Days 1 Hours"
+                  - generic [ref=e1837]:
+                    - text: 
+                    - generic [ref=e1838]: Completed 1 times
+              - generic [ref=e1839] [cursor=pointer]:
+                - generic [ref=e1840]:
+                  - generic [ref=e1841]:
+                    - img [ref=e1842]
+                    - heading "Provisions Upgrade" [level=1] [ref=e1843]
+                    - generic [ref=e1844]:
+                      - button "" [ref=e1845]
+                      - text: 
+                      - button "" [ref=e1846]
+                      - text: 
+                  - generic [ref=e1847]:
+                    - generic [ref=e1848]:
+                      - generic [ref=e1849]:
+                        - generic [ref=e1850]: Earn a pack containing 15 Common Gold Player Items and 25 Rare Gold Player items, rated 80 or lower.
+                        - generic [ref=e1853]: 0/1 SBCs
+                      - generic [ref=e1854]:
+                        - generic [ref=e1855]: Group Rewards
+                        - list [ref=e1856]:
+                          - listitem [ref=e1857]:
+                            - generic [ref=e1859]: x1 Provisions Pack (Untradeable)
+                    - generic [ref=e1862]:
+                      - img [ref=e1863]
+                      - text: 
+                - generic [ref=e1865]:
+                  - generic [ref=e1866]:
+                    - text: 
+                    - generic [ref=e1867]: "Repeatable: 5"
+                  - generic [ref=e1868]:
+                    - text: 
+                    - generic [ref=e1869]: 1 Hours 38 Mins
+                  - generic [ref=e1870]:
+                    - text: 
+                    - generic [ref=e1871]: "Expires In: 14 Days 1 Hours"
+                  - generic [ref=e1872]:
+                    - text: 
+                    - generic [ref=e1873]: Completed 1 times
+              - generic [ref=e1874] [cursor=pointer]:
+                - generic [ref=e1875]:
+                  - generic [ref=e1876]:
+                    - img [ref=e1877]
+                    - heading "Daily Bronze Upgrade" [level=1] [ref=e1878]
+                    - generic [ref=e1879]:
+                      - button "" [ref=e1880]
+                      - text: 
+                      - button "" [ref=e1881]
+                      - text: 
+                  - generic [ref=e1882]:
+                    - generic [ref=e1883]:
+                      - generic [ref=e1884]:
+                        - generic [ref=e1885]: Earn a Premium Bronze Players Pack!
+                        - generic [ref=e1888]: 0/1 SBCs
+                      - generic [ref=e1889]:
+                        - generic [ref=e1890]: Group Rewards
+                        - list [ref=e1891]:
+                          - listitem [ref=e1892]:
+                            - generic [ref=e1894]: x1 BRONZE PLAYERS PREMIUM (Untradeable)
+                    - generic [ref=e1897]:
+                      - img [ref=e1898]
+                      - text: 
+                - generic [ref=e1900]:
+                  - generic [ref=e1901]:
+                    - text: 
+                    - generic [ref=e1902]: "Repeatable: 5"
+                  - generic [ref=e1903]:
+                    - text: 
+                    - generic [ref=e1904]: 2 Hours 38 Mins
+                  - generic [ref=e1905]:
+                    - text: 
+                    - generic [ref=e1906]: "Expires In: 27 Days 1 Hours"
+                  - generic [ref=e1907]:
+                    - text: 
+                    - generic [ref=e1908]: Completed 0 times
+              - generic [ref=e1909] [cursor=pointer]:
+                - generic [ref=e1910]:
+                  - generic [ref=e1911]:
+                    - img [ref=e1912]
+                    - heading "Daily Rare Gold Upgrade" [level=1] [ref=e1913]
+                    - generic [ref=e1914]:
+                      - button "" [ref=e1915]
+                      - text: 
+                      - button "" [ref=e1916]
+                      - text: 
+                  - generic [ref=e1917]:
+                    - generic [ref=e1918]:
+                      - generic [ref=e1919]:
+                        - generic [ref=e1920]: Earn a pack containing 5 Rare Gold Player Items, rated 78 or lower.
+                        - generic [ref=e1923]: 0/1 SBCs
+                      - generic [ref=e1924]:
+                        - generic [ref=e1925]: Group Rewards
+                        - list [ref=e1926]:
+                          - listitem [ref=e1927]:
+                            - generic [ref=e1929]: x1 5x Max. 78 Rare Gold Players Pack (Untradeable)
+                    - generic [ref=e1932]:
+                      - img [ref=e1933]
+                      - text: 
+                - generic [ref=e1935]:
+                  - generic [ref=e1936]:
+                    - text: 
+                    - generic [ref=e1937]: "Repeatable: 5"
+                  - generic [ref=e1938]:
+                    - text: 
+                    - generic [ref=e1939]: 2 Hours 38 Mins
+                  - generic [ref=e1940]:
+                    - text: 
+                    - generic [ref=e1941]: "Expires In: 27 Days 1 Hours"
+                  - generic [ref=e1942]:
+                    - text: 
+                    - generic [ref=e1943]: Completed 0 times
+              - generic [ref=e1944] [cursor=pointer]:
+                - generic [ref=e1945]:
+                  - generic [ref=e1946]:
+                    - img [ref=e1947]
+                    - heading "Mixed Leagues Upgrade" [level=1] [ref=e1948]
+                    - generic [ref=e1949]:
+                      - button "" [ref=e1950]
+                      - text: 
+                      - button "" [ref=e1951]
+                      - text: 
+                  - generic [ref=e1952]:
+                    - generic [ref=e1953]:
+                      - generic [ref=e1954]:
+                        - generic [ref=e1955]: Complete the Mixed Leagues Upgrade themed challenges to earn a reward.
+                        - generic [ref=e1958]: 0/4 SBCs
+                      - generic [ref=e1959]:
+                        - generic [ref=e1960]: Group Rewards
+                        - list [ref=e1961]:
+                          - listitem [ref=e1962]:
+                            - generic [ref=e1964]: x1 Small Rare Gold Players Pack (Untradeable)
+                    - generic [ref=e1967]:
+                      - img [ref=e1968]
+                      - text: 
+                - generic [ref=e1970]:
+                  - generic [ref=e1971]:
+                    - text: 
+                    - generic [ref=e1972]: Repeatable
+                  - text: 
+                  - generic [ref=e1973]:
+                    - text: 
+                    - generic [ref=e1974]: "Expires In: 27 Days 1 Hours"
+                  - generic [ref=e1975]:
+                    - text: 
+                    - generic [ref=e1976]: Completed 0 times
+              - generic [ref=e1977] [cursor=pointer]:
+                - generic [ref=e1978]:
+                  - generic [ref=e1979]:
+                    - img [ref=e1980]
+                    - heading "Premium Mixed Leagues Upgrade" [level=1] [ref=e1981]
+                    - generic [ref=e1982]:
+                      - button "" [ref=e1983]
+                      - text: 
+                      - button "" [ref=e1984]
+                      - text: 
+                  - generic [ref=e1985]:
+                    - generic [ref=e1986]:
+                      - generic [ref=e1987]:
+                        - generic [ref=e1988]: Complete the Premium Mixed Leagues Upgrade themed challenges to earn a reward.
+                        - generic [ref=e1991]: 0/4 SBCs
+                      - generic [ref=e1992]:
+                        - generic [ref=e1993]: Group Rewards
+                        - list [ref=e1994]:
+                          - listitem [ref=e1995]:
+                            - generic [ref=e1997]: x1 Prime Gold Players Pack (Untradeable)
+                    - generic [ref=e2000]:
+                      - img [ref=e2001]
+                      - text: 
+                - generic [ref=e2003]:
+                  - generic [ref=e2004]:
+                    - text: 
+                    - generic [ref=e2005]: Repeatable
+                  - text: 
+                  - generic [ref=e2006]:
+                    - text: 
+                    - generic [ref=e2007]: "Expires In: 27 Days 1 Hours"
+                  - generic [ref=e2008]:
+                    - text: 
+                    - generic [ref=e2009]: Completed 0 times
+              - generic [ref=e2010] [cursor=pointer]:
+                - generic [ref=e2011]:
+                  - generic [ref=e2012]:
+                    - img [ref=e2013]
+                    - heading "85 - 87 Upgrade" [level=1] [ref=e2014]
+                    - generic [ref=e2015]:
+                      - button "" [ref=e2016]
+                      - text: 
+                      - button "" [ref=e2017]
+                      - text: 
+                  - generic [ref=e2018]:
+                    - generic [ref=e2019]:
+                      - generic [ref=e2020]:
+                        - generic [ref=e2021]: Earn a pack containing 1 Rare Gold Player Item rated 85-87 OVR.
+                        - generic [ref=e2024]: 0/1 SBCs
+                      - generic [ref=e2025]:
+                        - generic [ref=e2026]: Group Rewards
+                        - list [ref=e2027]:
+                          - listitem [ref=e2028]:
+                            - generic [ref=e2030]: x1 85-87 Rare Gold Player Pack (Untradeable)
+                    - generic [ref=e2033]:
+                      - img [ref=e2034]
+                      - text: 
+                - generic [ref=e2036]:
+                  - generic [ref=e2037]:
+                    - text: 
+                    - generic [ref=e2038]: "Repeatable: 5"
+                  - generic [ref=e2039]:
+                    - text: 
+                    - generic [ref=e2040]: 1 Hours 38 Mins
+                  - generic [ref=e2041]:
+                    - text: 
+                    - generic [ref=e2042]: "Expires In: 27 Days 1 Hours"
+                  - generic [ref=e2043]:
+                    - text: 
+                    - generic [ref=e2044]: Completed 0 times
+              - generic [ref=e2045] [cursor=pointer]:
+                - generic [ref=e2046]:
+                  - generic [ref=e2047]:
+                    - img [ref=e2048]
+                    - heading "84+ TOTW Upgrade" [level=1] [ref=e2049]
+                    - generic [ref=e2050]:
+                      - button "" [ref=e2051]
+                      - text: 
+                      - button "" [ref=e2052]
+                      - text: 
+                  - generic [ref=e2053]:
+                    - generic [ref=e2054]:
+                      - generic [ref=e2055]:
+                        - generic [ref=e2056]: 84+ TOTW Upgrade
+                        - generic [ref=e2059]: 0/1 SBCs
+                      - generic [ref=e2060]:
+                        - generic [ref=e2061]: Group Rewards
+                        - list [ref=e2062]:
+                          - listitem [ref=e2063]:
+                            - generic [ref=e2065]: x1 84+ TOTW 1-30 Player Pack (Untradeable)
+                    - generic [ref=e2068]:
+                      - img [ref=e2069]
+                      - text: 
+                - generic [ref=e2071]:
+                  - generic [ref=e2072]:
+                    - text: 
+                    - generic [ref=e2073]: Repeatable
+                  - text: 
+                  - generic [ref=e2074]:
+                    - text: 
+                    - generic [ref=e2075]: "Expires In: 28 Days 1 Hours"
+                  - generic [ref=e2076]:
+                    - text: 
+                    - generic [ref=e2077]: Completed 14 times
+              - generic [ref=e2078] [cursor=pointer]:
+                - generic [ref=e2079]:
+                  - generic [ref=e2080]:
+                    - img [ref=e2081]
+                    - heading "TOTS Crafting Upgrade" [level=1] [ref=e2082]
+                    - generic [ref=e2083]:
+                      - button "" [ref=e2084]
+                      - text: 
+                      - button "" [ref=e2085]
+                      - text: 
+                  - generic [ref=e2086]:
+                    - generic [ref=e2087]:
+                      - generic [ref=e2088]:
+                        - generic [ref=e2089]: Complete this challenge to progress towards earning the TOTS Crafting Objective group reward.
+                        - generic [ref=e2092]: 0/1 SBCs
+                      - generic [ref=e2093]:
+                        - generic [ref=e2094]: Group Rewards
+                        - list [ref=e2095]:
+                          - listitem [ref=e2096]:
+                            - generic [ref=e2098]: x1 5x 77+ Rare Gold Players Pack (Untradeable)
+                    - generic [ref=e2101]:
+                      - img [ref=e2102]
+                      - text: 
+                - generic [ref=e2104]:
+                  - generic [ref=e2105]:
+                    - text: 
+                    - generic [ref=e2106]: Repeatable
+                  - text: 
+                  - generic [ref=e2107]:
+                    - text: 
+                    - generic [ref=e2108]: "Expires In: 28 Days 1 Hours"
+                  - generic [ref=e2109]:
+                    - text: 
+                    - generic [ref=e2110]: Completed 0 times
+              - generic [ref=e2111] [cursor=pointer]:
+                - generic [ref=e2112]:
+                  - generic [ref=e2113]:
+                    - img [ref=e2114]
+                    - 'heading "Bafana Bafana''s Dream: South Africa ''10" [level=1] [ref=e2115]'
+                    - generic [ref=e2116]:
+                      - button "" [ref=e2117]
+                      - text: 
+                      - button "" [ref=e2118]
+                      - text: 
+                  - generic [ref=e2119]:
+                    - generic [ref=e2120]:
+                      - generic [ref=e2121]:
+                        - generic [ref=e2122]: Complete these challenges themed around South Africa 2010's national team to earn Xavi Future Stars ICON Personal Loan for 7 Days and other Pack rewards.
+                        - generic [ref=e2125]: 0/3 SBCs
+                      - generic [ref=e2126]:
+                        - generic [ref=e2127]: Group Rewards
+                        - list [ref=e2128]:
+                          - listitem [ref=e2129]:
+                            - generic [ref=e2131]: x1 Future Stars ICON Xavi (Untradeable)
+                          - listitem [ref=e2132]: +1 More
+                    - generic [ref=e2135]:
+                      - generic [ref=e2139]: Xavi
+                      - generic [ref=e2140]:
+                        - generic [ref=e2141]:
+                          - generic [ref=e2142]: "93"
+                          - generic [ref=e2143]: CM
+                          - generic [ref=e2144]: 
+                          - generic [ref=e2145]: 
+                        - generic [ref=e2146]:
+                          - generic [ref=e2147]:
+                            - generic [ref=e2148]: PAC
+                            - generic [ref=e2149]: "87"
+                          - generic [ref=e2150]:
+                            - generic [ref=e2151]: SHO
+                            - generic [ref=e2152]: "85"
+                          - generic [ref=e2153]:
+                            - generic [ref=e2154]: PAS
+                            - generic [ref=e2155]: "94"
+                          - generic [ref=e2156]:
+                            - generic [ref=e2157]: DRI
+                            - generic [ref=e2158]: "94"
+                          - generic [ref=e2159]:
+                            - generic [ref=e2160]: DEF
+                            - generic [ref=e2161]: "80"
+                          - generic [ref=e2162]:
+                            - generic [ref=e2163]: PHY
+                            - generic [ref=e2164]: "82"
+                        - generic [ref=e2165]: ICN
+                        - generic [ref=e2166]:
+                          - generic [ref=e2167]: CDM
+                          - generic [ref=e2168]: CAM
+                          - generic [ref=e2169]: 4L 4
+                      - text:           +  +   
+                - generic [ref=e2172]:
+                  - generic [ref=e2173]:
+                    - text: 
+                    - generic [ref=e2174]: Non-Repeatable
+                  - text: 
+                  - generic [ref=e2175]:
+                    - text: 
+                    - generic [ref=e2176]: "Expires In: 69 Days 1 Hours"
+                  - text: 
+              - generic [ref=e2177] [cursor=pointer]:
+                - generic [ref=e2178]:
+                  - generic [ref=e2179]:
+                    - img [ref=e2180]
+                    - heading "Intro to Player SBCs" [level=1] [ref=e2181]
+                    - generic [ref=e2182]:
+                      - button "" [ref=e2183]
+                      - text: 
+                      - button "" [ref=e2184]
+                      - text: 
+                  - generic [ref=e2185]:
+                    - generic [ref=e2186]:
+                      - generic [ref=e2187]:
+                        - generic [ref=e2188]: Complete these Player-based challenges to earn rewards.
+                        - generic [ref=e2191]: 0/4 SBCs
+                      - generic [ref=e2192]:
+                        - generic [ref=e2193]: Group Rewards
+                        - list [ref=e2194]:
+                          - listitem [ref=e2195]:
+                            - generic [ref=e2197]: x1 Squad Foundations Bozdoğan (Untradeable)
+                    - generic [ref=e2200]:
+                      - generic [ref=e2203]: Bozdoğan
+                      - generic [ref=e2204]:
+                        - generic [ref=e2205]:
+                          - generic [ref=e2206]: "83"
+                          - generic [ref=e2207]: CM
+                          - generic [ref=e2208]: 
+                          - generic [ref=e2209]: 
+                        - generic [ref=e2210]:
+                          - generic [ref=e2211]:
+                            - generic [ref=e2212]: PAC
+                            - generic [ref=e2213]: "76"
+                          - generic [ref=e2214]:
+                            - generic [ref=e2215]: SHO
+                            - generic [ref=e2216]: "78"
+                          - generic [ref=e2217]:
+                            - generic [ref=e2218]: PAS
+                            - generic [ref=e2219]: "82"
+                          - generic [ref=e2220]:
+                            - generic [ref=e2221]: DRI
+                            - generic [ref=e2222]: "84"
+                          - generic [ref=e2223]:
+                            - generic [ref=e2224]: DEF
+                            - generic [ref=e2225]: "76"
+                          - generic [ref=e2226]:
+                            - generic [ref=e2227]: PHY
+                            - generic [ref=e2228]: "78"
+                        - generic [ref=e2229]: NED 1
+                        - generic [ref=e2230]:
+                          - generic [ref=e2231]: CDM
+                          - generic [ref=e2232]: 3R 3
+                      - text:            
+                - generic [ref=e2233]:
+                  - generic [ref=e2234]:
+                    - text: 
+                    - generic [ref=e2235]: Non-Repeatable
+                  - text:   
+              - generic [ref=e2236] [cursor=pointer]:
+                - generic [ref=e2237]:
+                  - generic [ref=e2238]:
+                    - img [ref=e2239]
+                    - heading "Intro to Upgrade SBCs" [level=1] [ref=e2240]
+                    - generic [ref=e2241]:
+                      - button "" [ref=e2242]
+                      - text: 
+                      - button "" [ref=e2243]
+                      - text: 
+                  - generic [ref=e2244]:
+                    - generic [ref=e2245]:
+                      - generic [ref=e2246]:
+                        - generic [ref=e2247]: Complete these Upgrade-based challenges to earn rewards.
+                        - generic [ref=e2250]: 0/3 SBCs
+                      - generic [ref=e2251]:
+                        - generic [ref=e2252]: Group Rewards
+                        - list [ref=e2253]:
+                          - listitem [ref=e2254]:
+                            - generic [ref=e2256]: x1 x2 Rare Gold Players Pack (Untradeable)
+                    - generic [ref=e2259]:
+                      - img [ref=e2260]
+                      - text: 
+                - generic [ref=e2262]:
+                  - generic [ref=e2263]:
+                    - text: 
+                    - generic [ref=e2264]: Non-Repeatable
+                  - text:   
+              - generic [ref=e2265] [cursor=pointer]:
+                - generic [ref=e2266]:
+                  - generic [ref=e2267]:
+                    - img [ref=e2268]
+                    - heading "Intro to Challenge SBCs" [level=1] [ref=e2269]
+                    - generic [ref=e2270]:
+                      - button "" [ref=e2271]
+                      - text: 
+                      - button "" [ref=e2272]
+                      - text: 
+                  - generic [ref=e2273]:
+                    - generic [ref=e2274]:
+                      - generic [ref=e2275]:
+                        - generic [ref=e2276]: Complete these Puzzle-based challenges to earn rewards.
+                        - generic [ref=e2279]: 0/4 SBCs
+                      - generic [ref=e2280]:
+                        - generic [ref=e2281]: Group Rewards
+                        - list [ref=e2282]:
+                          - listitem [ref=e2283]:
+                            - generic [ref=e2285]: x1 x2 Rare Gold Players Pack (Untradeable)
+                    - generic [ref=e2288]:
+                      - img [ref=e2289]
+                      - text: 
+                - generic [ref=e2291]:
+                  - generic [ref=e2292]:
+                    - text: 
+                    - generic [ref=e2293]: Non-Repeatable
+                  - text:   
+              - generic [ref=e2294] [cursor=pointer]:
+                - generic [ref=e2295]:
+                  - generic [ref=e2296]:
+                    - img [ref=e2297]
+                    - heading "Bronze Upgrade" [level=1] [ref=e2298]
+                    - generic [ref=e2299]:
+                      - button "" [ref=e2300]
+                      - text: 
+                      - button "" [ref=e2301]
+                      - text: 
+                  - generic [ref=e2302]:
+                    - generic [ref=e2303]:
+                      - generic [ref=e2304]:
+                        - generic [ref=e2305]: Exchange Bronze Items for rewards.
+                        - generic [ref=e2308]: 0/1 SBCs
+                      - generic [ref=e2309]:
+                        - generic [ref=e2310]: Group Rewards
+                        - list [ref=e2311]:
+                          - listitem [ref=e2312]:
+                            - generic [ref=e2314]: x1 x2 Silver Players Pack (Untradeable)
+                    - generic [ref=e2317]:
+                      - img [ref=e2318]
+                      - text: 
+                - generic [ref=e2320]:
+                  - generic [ref=e2321]:
+                    - text: 
+                    - generic [ref=e2322]: Repeatable
+                  - text:  
+                  - generic [ref=e2323]:
+                    - text: 
+                    - generic [ref=e2324]: Completed 1 times
+              - generic [ref=e2325] [cursor=pointer]:
+                - generic [ref=e2326]:
+                  - generic [ref=e2327]:
+                    - img [ref=e2328]
+                    - heading "Silver Upgrade" [level=1] [ref=e2329]
+                    - generic [ref=e2330]:
+                      - button "" [ref=e2331]
+                      - text: 
+                      - button "" [ref=e2332]
+                      - text: 
+                  - generic [ref=e2333]:
+                    - generic [ref=e2334]:
+                      - generic [ref=e2335]:
+                        - generic [ref=e2336]: Exchange Silver Items for rewards.
+                        - generic [ref=e2339]: 0/1 SBCs
+                      - generic [ref=e2340]:
+                        - generic [ref=e2341]: Group Rewards
+                        - list [ref=e2342]:
+                          - listitem [ref=e2343]:
+                            - generic [ref=e2345]: x1 x3 Common Gold Players Pack (Untradeable)
+                    - generic [ref=e2348]:
+                      - img [ref=e2349]
+                      - text: 
+                - generic [ref=e2351]:
+                  - generic [ref=e2352]:
+                    - text: 
+                    - generic [ref=e2353]: Repeatable
+                  - text:  
+                  - generic [ref=e2354]:
+                    - text: 
+                    - generic [ref=e2355]: Completed 1 times
+              - generic [ref=e2356] [cursor=pointer]:
+                - generic [ref=e2357]:
+                  - generic [ref=e2358]:
+                    - img [ref=e2359]
+                    - heading "Gold Upgrade" [level=1] [ref=e2360]
+                    - generic [ref=e2361]:
+                      - button "" [ref=e2362]
+                      - text: 
+                      - button "" [ref=e2363]
+                      - text: 
+                  - generic [ref=e2364]:
+                    - generic [ref=e2365]:
+                      - generic [ref=e2366]:
+                        - generic [ref=e2367]: Exchange Gold Items for rewards.
+                        - generic [ref=e2370]: 0/1 SBCs
+                      - generic [ref=e2371]:
+                        - generic [ref=e2372]: Group Rewards
+                        - list [ref=e2373]:
+                          - listitem [ref=e2374]:
+                            - generic [ref=e2376]: x1 x2 Rare Gold Players Pack (Untradeable)
+                    - generic [ref=e2379]:
+                      - img [ref=e2380]
+                      - text: 
+                - generic [ref=e2382]:
+                  - generic [ref=e2383]:
+                    - text: 
+                    - generic [ref=e2384]: Repeatable
+                  - text:  
+                  - generic [ref=e2385]:
+                    - text: 
+                    - generic [ref=e2386]: Completed 0 times
+              - generic [ref=e2387]:
+                - generic [ref=e2388]:
+                  - generic [ref=e2389]:
+                    - img [ref=e2390]
+                    - heading "5 of 10 79+ Player Pick" [level=1] [ref=e2391]
+                    - generic [ref=e2392]:
+                      - button "" [ref=e2393] [cursor=pointer]
+                      - text: 
+                      - button "" [ref=e2394] [cursor=pointer]
+                      - text: 
+                  - generic [ref=e2397]:
+                    - generic [ref=e2398]: Earn 5 of 10 Rare Gold Player Items, rated 79 or higher.
+                    - generic [ref=e2402]: 2/2 SBCs
+                - generic [ref=e2403]:
+                  - generic [ref=e2404]:
+                    - text: 
+                    - generic [ref=e2405]: "Repeatable: 0"
+                  - generic [ref=e2406]:
+                    - text: 
+                    - generic [ref=e2407]: 1 Hours 38 Mins
+                  - text: 
+                  - generic [ref=e2408]:
+                    - text: 
+                    - generic [ref=e2409]: Completed 3 times
+              - generic [ref=e2410]:
+                - generic [ref=e2411]:
+                  - generic [ref=e2412]:
+                    - img [ref=e2413]
+                    - heading "Daily Silver Upgrade" [level=1] [ref=e2414]
+                    - generic [ref=e2415]:
+                      - button "" [ref=e2416] [cursor=pointer]
+                      - text: 
+                      - button "" [ref=e2417] [cursor=pointer]
+                      - text: 
+                  - generic [ref=e2420]:
+                    - generic [ref=e2421]: Earn a Premium Silver Players Pack!
+                    - generic [ref=e2425]: 1/1 SBCs
+                - generic [ref=e2426]:
+                  - generic [ref=e2427]:
+                    - text: 
+                    - generic [ref=e2428]: "Repeatable: 0"
+                  - generic [ref=e2429]:
+                    - text: 
+                    - generic [ref=e2430]: 2 Hours 38 Mins
+                  - text: 
+                  - generic [ref=e2431]:
+                    - text: 
+                    - generic [ref=e2432]: Completed 5 times
+              - generic [ref=e2433]:
+                - generic [ref=e2434]:
+                  - generic [ref=e2435]:
+                    - img [ref=e2436]
+                    - heading "Daily Common Gold Upgrade" [level=1] [ref=e2437]
+                    - generic [ref=e2438]:
+                      - button "" [ref=e2439] [cursor=pointer]
+                      - text: 
+                      - button "" [ref=e2440] [cursor=pointer]
+                      - text: 
+                  - generic [ref=e2443]:
+                    - generic [ref=e2444]: Earn a pack containing 11 Gold Player Items (10 Common, 1 Rare).
+                    - generic [ref=e2448]: 1/1 SBCs
+                - generic [ref=e2449]:
+                  - generic [ref=e2450]:
+                    - text: 
+                    - generic [ref=e2451]: "Repeatable: 0"
+                  - generic [ref=e2452]:
+                    - text: 
+                    - generic [ref=e2453]: 2 Hours 38 Mins
+                  - text: 
+                  - generic [ref=e2454]:
+                    - text: 
+                    - generic [ref=e2455]: Completed 5 times
+              - generic [ref=e2456]:
+                - generic [ref=e2457]:
+                  - generic [ref=e2458]:
+                    - img [ref=e2459]
+                    - heading "Intro to SBCs" [level=1] [ref=e2460]
+                    - generic [ref=e2461]:
+                      - button "" [ref=e2462] [cursor=pointer]
+                      - text: 
+                      - button "" [ref=e2463] [cursor=pointer]
+                      - text: 
+                  - generic [ref=e2466]:
+                    - generic [ref=e2467]: Complete these OVR-based challenges to earn rewards.
+                    - generic [ref=e2471]: 4/4 SBCs
+                - generic [ref=e2472]:
+                  - generic [ref=e2473]:
+                    - text: 
+                    - generic [ref=e2474]: Non-Repeatable
+                  - text:   
+          - button "" [ref=e2475] [cursor=pointer]
+      - navigation [ref=e150]:
+        - button " Home" [ref=e151] [cursor=pointer]:
+          - text: 
+          - generic [ref=e152]: Home
+        - button " Squads" [ref=e153] [cursor=pointer]:
+          - text: 
+          - generic [ref=e154]: Squads
+        - button " Transfers" [ref=e155] [cursor=pointer]:
+          - text: 
+          - generic [ref=e156]: Transfers
+        - button " Store" [ref=e157] [cursor=pointer]:
+          - text: 
+          - generic [ref=e158]: Store
+        - button " Club" [ref=e159] [cursor=pointer]:
+          - text: 
+          - generic [ref=e160]: Club
+        - button " SBC" [ref=e161] [cursor=pointer]:
+          - text: 
+          - generic [ref=e162]: SBC
+        - button " Evolutions" [ref=e163] [cursor=pointer]:
+          - text: 
+          - generic [ref=e164]: Evolutions
+        - button " Settings" [ref=e165] [cursor=pointer]:
+          - text: 
+          - generic [ref=e166]: Settings
+        - button "Paletools" [ref=e167] [cursor=pointer]:
+          - img [ref=e168]
+          - generic [ref=e169]: Paletools
+        - button " Club Analyzer" [ref=e170] [cursor=pointer]:
+          - text: 
+          - generic [ref=e171]: Club Analyzer
+  - text: 

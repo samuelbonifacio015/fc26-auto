@@ -1,0 +1,92 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - link "Back to FIFA" [ref=e4] [cursor=pointer]:
+      - /url: https://www.ea.com/fifa/ultimate-team/features
+    - link [ref=e5] [cursor=pointer]:
+      - /url: https://www.ea.com
+  - main [ref=e2]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - text: 
+          - heading "Home" [level=1] [ref=e9]
+          - generic [ref=e10]:
+            - generic [ref=e11]: 33,436
+            - generic [ref=e12] [cursor=pointer]:  0
+          - generic [ref=e13]:
+            - generic [ref=e14]:
+              - generic [ref=e15]: Est. May 2024
+              - generic [ref=e16]: CHAMOS SMP
+            - img [ref=e17]
+          - button " 1" [ref=e19] [cursor=pointer]:
+            - text: 
+            - text: "1"
+        - generic [ref=e22]:
+          - generic [ref=e23] [cursor=pointer]:
+            - heading "Unassigned Items" [level=1] [ref=e25]
+            - generic [ref=e27]:
+              - generic [ref=e28]: "1"
+              - generic [ref=e29]:
+                - text: Item
+                - text: Remaining
+          - generic [ref=e30] [cursor=pointer]:
+            - heading "FC Hub" [level=1] [ref=e32]
+            - generic [ref=e34]:
+              - generic [ref=e36]:
+                - 'heading "Season 7: South Africa ''10" [level=2] [ref=e37]'
+                - generic [ref=e38]: 33 Days 15 Hours Left
+              - paragraph [ref=e39]: Check back daily to discover new Objectives for the opportunity to earn rewards.
+          - generic [ref=e40] [cursor=pointer]:
+            - heading "SBC" [level=1] [ref=e42]
+            - paragraph [ref=e46]: Exchange unique Squads of Players from your Club for exciting rewards!
+          - generic [ref=e47] [cursor=pointer]:
+            - generic [ref=e48]:
+              - heading [level=1]
+            - generic [ref=e49]:
+              - paragraph
+          - generic [ref=e51] [cursor=pointer]:
+            - heading "Evolutions" [level=1] [ref=e53]
+            - paragraph [ref=e57]: Carve out your own progression path. Level up players in your club by completing challenges.
+          - heading "Transfer List" [level=1] [ref=e61]
+          - generic [ref=e63] [cursor=pointer]:
+            - heading "Active Squad" [level=1] [ref=e65]
+            - generic [ref=e67]:
+              - generic [ref=e69]:
+                - generic [ref=e70]: probando
+                - generic [ref=e71]: 4-3-3 (2)
+              - generic [ref=e72]:
+                - generic [ref=e73]:
+                  - generic [ref=e74]: Rating
+                  - generic [ref=e78]: "91"
+                - generic [ref=e79]:
+                  - generic [ref=e80]: Chemistry
+                  - generic [ref=e81]: 26/33
+          - generic [ref=e82] [cursor=pointer]:
+            - heading "Competitions" [level=1] [ref=e84]
+            - paragraph [ref=e88]: "Track your progress within UT Game Modes: Squad Battles, Rivals, and Champions. View live Rush event requirements."
+      - navigation [ref=e89]:
+        - button " Home" [ref=e90] [cursor=pointer]:
+          - text: 
+          - generic [ref=e91]: Home
+        - button " Squads" [ref=e92] [cursor=pointer]:
+          - text: 
+          - generic [ref=e93]: Squads
+        - button " Transfers" [ref=e94] [cursor=pointer]:
+          - text: 
+          - generic [ref=e95]: Transfers
+        - button " Store" [ref=e96] [cursor=pointer]:
+          - text: 
+          - generic [ref=e97]: Store
+        - button " Club" [ref=e98] [cursor=pointer]:
+          - text: 
+          - generic [ref=e99]: Club
+        - button " SBC" [ref=e100] [cursor=pointer]:
+          - text: 
+          - generic [ref=e101]: SBC
+        - button " Evolutions" [ref=e102] [cursor=pointer]:
+          - text: 
+          - generic [ref=e103]: Evolutions
+        - button " Settings" [ref=e104] [cursor=pointer]:
+          - text: 
+          - generic [ref=e105]: Settings
+  - text: 
