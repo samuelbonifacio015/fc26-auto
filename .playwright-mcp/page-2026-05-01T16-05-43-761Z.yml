@@ -1,0 +1,237 @@
+- generic [active] [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e2589]:
+      - generic [ref=e2590]:
+        - generic [ref=e2591]:
+          - button " [ Digit1 ]" [ref=e2592] [cursor=pointer]
+          - heading "84+ TOTW Upgrade" [level=1] [ref=e2593]
+          - generic [ref=e2594]:
+            - generic [ref=e2595]: v26.0.28
+            - link "@paleta" [ref=e2597] [cursor=pointer]:
+              - /url: https://twitter.com/paleta
+          - link [ref=e2599] [cursor=pointer]:
+            - /url: https://ceneka.net/mp/d/paletaeaa
+            - img [ref=e2600]
+          - link [ref=e2602] [cursor=pointer]:
+            - /url: https://paypal.me/paletools
+            - img [ref=e2603]
+          - generic [ref=e2604]: Grid Mode
+          - generic [ref=e2608]: Wide Mode
+          - generic [ref=e2612]:
+            - generic [ref=e2613] [cursor=pointer]: 33,436
+            - generic [ref=e2614] [cursor=pointer]:  0
+          - generic [ref=e2615]:
+            - generic [ref=e2616]:
+              - generic [ref=e2617]: Est. May 2024
+              - generic [ref=e2618]: CHAMOS SMP
+              - generic [ref=e2619]:
+                - text: "W-D-L:"
+                - generic [ref=e2620]: 
+            - img [ref=e2621]
+          - button " 1" [ref=e2623] [cursor=pointer]:
+            - text: 
+            - text: "1"
+        - generic [ref=e2626]:
+          - generic [ref=e2630]:
+            - generic:
+              - generic [ref=e2631]: 84+ TOTW Upgrade
+              - generic [ref=e2632]:
+                - heading "Challenge Requirements" [level=3] [ref=e2633]
+                - list [ref=e2634]:
+                  - listitem [ref=e2635]: "Team Rating: Min. 84"
+                  - listitem [ref=e2636]: "Number of Players in the Squad: 11"
+              - generic [ref=e2637]:
+                - generic [ref=e2638]: Group Rewards
+                - list [ref=e2639]:
+                  - listitem [ref=e2640]:
+                    - generic:
+                      - generic: 
+                    - generic [ref=e2642]: x1 84+ TOTW 1-30 Player Pack (Untradeable)
+            - generic [ref=e2643]:
+              - button "Exchange Players [ KeyS ]" [disabled] [ref=e2644]
+              - button "Use Squad Builder [ KeyB ]" [ref=e2645] [cursor=pointer]
+              - button "Build Using Template [ KeyT ]" [disabled] [ref=e2646]
+              - generic [ref=e2647]:
+                - button "Smart Builder" [ref=e2648] [cursor=pointer]
+                - button "Edit" [ref=e2649] [cursor=pointer]
+              - button "Clear Squad [ KeyC ]" [disabled] [ref=e2650]
+              - button "Use duplicated players [ KeyD ]" [ref=e2651] [cursor=pointer]
+              - button "Use unassigned players [ KeyU ]" [ref=e2652] [cursor=pointer]
+              - button "Use Transfer List players [ KeyX ]" [ref=e2653] [cursor=pointer]
+              - button "Import SBC [ KeyI ]" [ref=e2654] [cursor=pointer]
+              - button "Repeat Search [ undefined ]" [ref=e2655] [cursor=pointer]
+              - button "Edit SBC Template [ KeyE ]" [ref=e2656] [cursor=pointer]
+              - button "Add Multiple Players [ KeyM ]" [ref=e2657] [cursor=pointer]
+            - generic [ref=e2658]:
+              - generic [ref=e2659]:
+                - text: 
+                - generic [ref=e2660]: Repeatable
+              - generic [ref=e2661]:
+                - text: 
+                - generic [ref=e2662]: "Expires In: 28 Days"
+              - generic [ref=e2663]:
+                - text: 
+                - generic [ref=e2664]: Completed 14 times
+          - generic [ref=e2665]:
+            - generic [ref=e2666]:
+              - generic [ref=e2667] [cursor=pointer]:
+                - generic [ref=e2668]: Requirements
+                - generic [ref=e2672]: 0/2 
+              - generic [ref=e2673]:
+                - generic [ref=e2674]:
+                  - generic [ref=e2675]: Rating
+                  - generic [ref=e2678]: "0"
+                - generic [ref=e2679]:
+                  - generic [ref=e2680]: Chemistry
+                  - generic [ref=e2681]:
+                    - generic [ref=e2682]: 0/33
+                    - button "" [ref=e2683] [cursor=pointer]
+              - button "Calculate Missing Ratings" [ref=e2684] [cursor=pointer]
+            - generic [ref=e2685]:
+              - generic [ref=e2686]:
+                - generic [ref=e2688]:
+                  - generic [ref=e2689]:
+                    - generic [ref=e2690]: Pitch
+                    - generic [ref=e2692]: "0"
+                  - generic [ref=e2693]:
+                    - generic [ref=e2694]: Subs
+                    - generic [ref=e2696]: "0"
+                  - generic [ref=e2697]:
+                    - generic [ref=e2698]: Reserves
+                    - generic [ref=e2700]: "0"
+                  - generic [ref=e2701]:
+                    - generic [ref=e2702]: Total
+                    - generic [ref=e2704]: "0"
+                - generic [ref=e2705]:
+                  - generic [ref=e2707]: GK
+                  - text:   
+                  - generic [ref=e2708] [cursor=pointer]:          
+                - generic [ref=e2709]:
+                  - generic [ref=e2711]: RB
+                  - text:   
+                  - generic [ref=e2712] [cursor=pointer]:          
+                - generic [ref=e2713]:
+                  - generic [ref=e2715]: CB
+                  - text:   
+                  - generic [ref=e2716] [cursor=pointer]:          
+                - generic [ref=e2717]:
+                  - generic [ref=e2719]: CB
+                  - text:   
+                  - generic [ref=e2720] [cursor=pointer]:          
+                - generic [ref=e2721]:
+                  - generic [ref=e2723]: LB
+                  - text:   
+                  - generic [ref=e2724] [cursor=pointer]:          
+                - generic [ref=e2725]:
+                  - generic [ref=e2727]: CM
+                  - text:   
+                  - generic [ref=e2728] [cursor=pointer]:          
+                - generic [ref=e2729]:
+                  - generic [ref=e2731]: CM
+                  - text:   
+                  - generic [ref=e2732] [cursor=pointer]:          
+                - generic [ref=e2733]:
+                  - generic [ref=e2735]: CM
+                  - text:   
+                  - generic [ref=e2736] [cursor=pointer]:          
+                - generic [ref=e2737]:
+                  - generic [ref=e2739]: CAM
+                  - text:   
+                  - generic [ref=e2740] [cursor=pointer]:          
+                - generic [ref=e2741]:
+                  - generic [ref=e2743]: CAM
+                  - text:   
+                  - generic [ref=e2744] [cursor=pointer]:          
+                - generic [ref=e2745]:
+                  - generic [ref=e2747]: ST
+                  - text:   
+                  - generic [ref=e2748] [cursor=pointer]:          
+              - button " Work Area" [ref=e2749] [cursor=pointer]:
+                - generic [ref=e2750]: 
+                - generic [ref=e2751]: Work Area
+              - button " Submit" [disabled] [ref=e2752]:
+                - generic [ref=e2753]: 
+                - generic [ref=e2754]: Submit
+              - generic [ref=e2755]:
+                - generic [ref=e2756]:
+                  - generic [ref=e2757]:
+                    - text:   
+                    - generic [ref=e2758] [cursor=pointer]:          
+                  - generic [ref=e2759]:
+                    - text:   
+                    - generic [ref=e2760] [cursor=pointer]:          
+                  - generic [ref=e2761]:
+                    - text:   
+                    - generic [ref=e2762] [cursor=pointer]:          
+                  - generic [ref=e2763]:
+                    - text:   
+                    - generic [ref=e2764] [cursor=pointer]:          
+                  - generic [ref=e2765]:
+                    - text:   
+                    - generic [ref=e2766] [cursor=pointer]:          
+                  - generic [ref=e2767]:
+                    - text:   
+                    - generic [ref=e2768] [cursor=pointer]:          
+                  - generic [ref=e2769]:
+                    - text:   
+                    - generic [ref=e2770] [cursor=pointer]:          
+                  - generic [ref=e2771]:
+                    - text:   
+                    - generic [ref=e2772] [cursor=pointer]:          
+                  - generic [ref=e2773]:
+                    - text:   
+                    - generic [ref=e2774] [cursor=pointer]:          
+                  - generic [ref=e2775]:
+                    - text:   
+                    - generic [ref=e2776] [cursor=pointer]:          
+                  - generic [ref=e2777]:
+                    - text:   
+                    - generic [ref=e2778] [cursor=pointer]:          
+                  - generic [ref=e2779]:
+                    - text:   
+                    - generic [ref=e2780] [cursor=pointer]:          
+                - generic [ref=e2781]:
+                  - button "Send To Field" [ref=e2782] [cursor=pointer]
+                  - button "Send to Field to Position" [ref=e2783] [cursor=pointer]
+                  - button "Send to Club" [ref=e2784] [cursor=pointer]
+                - paragraph [ref=e2785]:
+                  - text: This is a working area for Players in SBC.
+                  - text: These players will not be removed from your Club when the Challenge is submitted.
+            - generic:
+              - generic:
+                - heading "Challenge Requirements" [level=3]
+                - list:
+                  - listitem: "Team Rating: Min. 84"
+                  - listitem: "Number of Players in the Squad: 11"
+      - navigation [ref=e2786]:
+        - button " Home" [ref=e2787] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2788]: Home
+        - button " Squads" [ref=e2789] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2790]: Squads
+        - button " Transfers" [ref=e2791] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2792]: Transfers
+        - button " Store" [ref=e2793] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2794]: Store
+        - button " Club" [ref=e2795] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2796]: Club
+        - button " SBC" [ref=e2797] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2798]: SBC
+        - button " Evolutions" [ref=e2799] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2800]: Evolutions
+        - button " Settings" [ref=e2801] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2802]: Settings
+        - button "Paletools" [ref=e2803] [cursor=pointer]:
+          - img [ref=e2804]
+          - generic [ref=e2805]: Paletools
+        - button " Club Analyzer" [ref=e2806] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2807]: Club Analyzer
+  - text: 

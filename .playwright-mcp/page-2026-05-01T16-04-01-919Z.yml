@@ -1,0 +1,152 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - navigation [ref=e5]:
+        - list [ref=e6]:
+          - listitem [ref=e7] [cursor=pointer]:
+            - button "Profile" [ref=e8]:
+              - img "User Avatar" [ref=e10]:
+                - img
+          - listitem [ref=e11] [cursor=pointer]:
+            - button "Help" [ref=e12]:
+              - img "Help" [ref=e13]
+          - listitem [ref=e16] [cursor=pointer]:
+            - link "Electronic Arts Home Page - Official EA Site" [ref=e17]:
+              - /url: https://www.ea.com
+              - img "Electronic Arts Home Page - Official EA Site" [ref=e18]:
+                - img
+    - generic:
+      - generic:
+        - generic:
+          - img
+  - navigation [ref=e19]:
+    - button "Menu" [ref=e20] [cursor=pointer]:
+      - img
+    - link "Electronic Arts Home Electronics Arts Home" [ref=e21] [cursor=pointer]:
+      - /url: https://www.ea.com/
+      - text: Electronic Arts Home
+      - img "Electronics Arts Home" [ref=e22]
+    - generic [ref=e23]:
+      - generic:
+        - button "GAMES" [ref=e26] [cursor=pointer]: GAMES
+        - button "EXPERIENCES" [ref=e30] [cursor=pointer]: EXPERIENCES
+        - button "ABOUT" [ref=e34] [cursor=pointer]: ABOUT
+        - button "COMMITMENTS" [ref=e38] [cursor=pointer]: COMMITMENTS
+        - button "RESOURCES" [ref=e42] [cursor=pointer]: RESOURCES
+  - main [ref=e44]:
+    - generic [ref=e47]:
+      - heading "Sorry, the page you were looking for can’t be found." [level=2] [ref=e48]
+      - link "Return to homepage" [ref=e51] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e52]: Return to homepage
+  - contentinfo [ref=e53]:
+    - generic [ref=e55]:
+      - generic [ref=e58]:
+        - generic:
+          - link "Careers" [ref=e60] [cursor=pointer]:
+            - /url: /careers
+          - link "Executives" [ref=e62] [cursor=pointer]:
+            - /url: /executives
+          - link "Impact Report" [ref=e64] [cursor=pointer]:
+            - /url: https://media.contentapi.ea.com/content/dam/eacom/common/ea-impact-report-2025.pdf
+          - link "Our Commitments" [ref=e66] [cursor=pointer]:
+            - /url: /commitments
+          - link "Partner With Us" [ref=e68] [cursor=pointer]:
+            - /url: /brand-partnerships
+      - generic [ref=e70]:
+        - heading "Join The Conversation" [level=3] [ref=e71]
+        - generic [ref=e72]:
+          - generic:
+            - link "Facebook" [ref=e74] [cursor=pointer]:
+              - /url: https://www.facebook.com/EA/
+              - img "Facebook" [ref=e75]:
+                - img
+            - link "Twitter" [ref=e77] [cursor=pointer]:
+              - /url: https://www.twitter.com/ea
+              - img "Twitter" [ref=e78]:
+                - img
+            - link "YouTube" [ref=e80] [cursor=pointer]:
+              - /url: https://www.youtube.com/EA
+              - img "YouTube" [ref=e81]:
+                - img
+            - link "Instagram" [ref=e83] [cursor=pointer]:
+              - /url: https://www.instagram.com/ea
+              - img "Instagram" [ref=e84]:
+                - img
+            - link "Twitch" [ref=e86] [cursor=pointer]:
+              - /url: https://www.twitch.tv/ea
+              - img "Twitch" [ref=e87]:
+                - img
+            - link "LinkedIn" [ref=e89] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/electronic-arts/
+              - img "LinkedIn" [ref=e90]:
+                - img
+    - generic [ref=e93]:
+      - link "Electronics Arts Home" [ref=e95] [cursor=pointer]:
+        - /url: https://www.ea.com
+        - img "Electronics Arts Home" [ref=e96]
+      - generic [ref=e97]:
+        - generic [ref=e98]:
+          - generic [ref=e99]:
+            - generic:
+              - link "Game Library" [ref=e101] [cursor=pointer]:
+                - /url: /games/library
+              - link "Subscribe" [ref=e103] [cursor=pointer]:
+                - /url: /subscribe
+              - link "Redeem Code" [ref=e105] [cursor=pointer]:
+                - /url: /redeem
+              - link "EA app" [ref=e107] [cursor=pointer]:
+                - /url: /ea-app
+              - link "About" [ref=e109] [cursor=pointer]:
+                - /url: /about
+              - link "Accessibility" [ref=e111] [cursor=pointer]:
+                - /url: /able
+              - link "Help" [ref=e113] [cursor=pointer]:
+                - /url: https://help.ea.com/
+              - link "Forums" [ref=e115] [cursor=pointer]:
+                - /url: https://forums.ea.com
+          - button "Language United States" [ref=e118]:
+            - generic [ref=e119]: Language
+            - generic [ref=e120]:
+              - generic [ref=e122]: United States
+              - generic [ref=e123]:
+                - img
+        - generic [ref=e126]:
+          - generic [ref=e127]:
+            - generic:
+              - link "Legal & Privacy" [ref=e129] [cursor=pointer]:
+                - /url: http://www.ea.com/legal
+              - link "User Agreement" [ref=e131] [cursor=pointer]:
+                - /url: https://www.ea.com/terms-of-service
+              - link "Privacy & Cookie Policy" [ref=e133] [cursor=pointer]:
+                - /url: https://www.ea.com/legal/privacy-and-cookie-policy
+              - link "Online Service Updates" [ref=e135] [cursor=pointer]:
+                - /url: /service-updates
+              - link "Security" [ref=e137] [cursor=pointer]:
+                - /url: /security
+          - generic [ref=e138]: © 2026 Electronic Arts Inc.
+  - dialog [ref=e139]:
+    - generic [ref=e140]:
+      - button [ref=e142] [cursor=pointer]:
+        - generic:
+          - img
+      - generic [ref=e146]:
+        - heading [level=6] [ref=e148]: Please provide your birth date.
+        - generic [ref=e151]:
+          - generic [ref=e152]: Enter your birthdate
+          - generic [ref=e153]:
+            - textbox [ref=e155]:
+              - /placeholder: MM
+            - generic [ref=e156]: /
+            - generic:
+              - textbox:
+                - /placeholder: DD
+            - generic [ref=e157]: /
+            - generic:
+              - textbox:
+                - /placeholder: YYYY
+        - generic [ref=e159]:
+          - button [ref=e160] [cursor=pointer]: Submit
+          - generic:
+            - generic:
+              - img

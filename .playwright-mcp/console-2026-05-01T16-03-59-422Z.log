@@ -1,0 +1,12 @@
+[     708ms] [ERROR] Failed to load resource: the server responded with a status of 404 () @ https://www.ea.com/fc/ultimate-team/web-app:0
+[    2418ms] TypeError: Cannot read properties of null (reading 'addEventListener')
+    at <anonymous>:1:280
+    at HTMLBodyElement.nrWrapper [as insertBefore] (https://www.ea.com/newrelic.js:2:26939)
+    at https://www.googletagmanager.com/gtm.js?id=GTM-TG32RCX:716:429
+    at UQ (https://www.googletagmanager.com/gtm.js?id=GTM-TG32RCX:718:31)
+    at Jd.TQ (https://www.googletagmanager.com/gtm.js?id=GTM-TG32RCX:715:92)
+    at Jd.<anonymous> (https://www.googletagmanager.com/gtm.js?id=GTM-TG32RCX:258:187)
+    at k.apply (https://www.googletagmanager.com/gtm.js?id=GTM-TG32RCX:184:466)
+    at hb (https://www.googletagmanager.com/gtm.js?id=GTM-TG32RCX:147:719)
+    at gb (https://www.googletagmanager.com/gtm.js?id=GTM-TG32RCX:147:470)
+    at Jd.<anonymous> (https://www.googletagmanager.com/gtm.js?id=GTM-TG32RCX:208:473)

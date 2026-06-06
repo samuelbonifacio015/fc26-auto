@@ -1,0 +1,384 @@
+- generic [ref=e1]:
+  - main [ref=e2]:
+    - generic [ref=e2589]:
+      - generic [ref=e2590]:
+        - generic [ref=e2591]:
+          - button " [ Digit1 ]" [ref=e2592] [cursor=pointer]
+          - heading "84+ TOTW Upgrade" [level=1] [ref=e2593]
+          - generic [ref=e2594]:
+            - generic [ref=e2595]: v26.0.28
+            - link "@paleta" [ref=e2597] [cursor=pointer]:
+              - /url: https://twitter.com/paleta
+          - link [ref=e2599] [cursor=pointer]:
+            - /url: https://ceneka.net/mp/d/paletaeaa
+            - img [ref=e2600]
+          - link [ref=e2602] [cursor=pointer]:
+            - /url: https://paypal.me/paletools
+            - img [ref=e2603]
+          - generic [ref=e2604]: Grid Mode
+          - generic [ref=e2608]: Wide Mode
+          - generic [ref=e2612]:
+            - generic [ref=e2613] [cursor=pointer]: 33,436
+            - generic [ref=e2614] [cursor=pointer]:  0
+          - generic [ref=e2615]:
+            - generic [ref=e2616]:
+              - generic [ref=e2617]: Est. May 2024
+              - generic [ref=e2618]: CHAMOS SMP
+              - generic [ref=e2619]:
+                - text: "W-D-L:"
+                - generic [ref=e2620]: 
+            - img [ref=e2621]
+          - button " 1" [ref=e2623] [cursor=pointer]:
+            - text: 
+            - text: "1"
+        - generic [ref=e2626]:
+          - generic [ref=e2630]:
+            - generic:
+              - generic [ref=e2631]: 84+ TOTW Upgrade
+              - generic [ref=e2632]:
+                - heading "Challenge Requirements" [level=3] [ref=e2633]
+                - list [ref=e2634]:
+                  - listitem [ref=e2808]: "Team Rating: Min. 84 "
+                  - listitem [ref=e2809]: "Number of Players in the Squad: 11 "
+              - generic [ref=e2637]:
+                - generic [ref=e2638]: Group Rewards
+                - list [ref=e2639]:
+                  - listitem [ref=e2640]:
+                    - generic:
+                      - generic: 
+                    - generic [ref=e2642]: x1 84+ TOTW 1-30 Player Pack (Untradeable)
+            - generic [ref=e2643]:
+              - button "Exchange Players [ KeyS ]" [ref=e2644] [cursor=pointer]
+              - button "Use Squad Builder [ KeyB ]" [ref=e2645] [cursor=pointer]
+              - button "Build Using Template [ KeyT ]" [disabled] [ref=e2646]
+              - generic [ref=e2647]:
+                - button "Smart Builder" [active] [ref=e2648] [cursor=pointer]
+                - button "Edit" [ref=e2649] [cursor=pointer]
+              - button "Clear Squad [ KeyC ]" [ref=e2650] [cursor=pointer]
+              - button "Use duplicated players [ KeyD ]" [ref=e2651] [cursor=pointer]
+              - button "Use unassigned players [ KeyU ]" [ref=e2652] [cursor=pointer]
+              - button "Use Transfer List players [ KeyX ]" [ref=e2653] [cursor=pointer]
+              - button "Import SBC [ KeyI ]" [ref=e2654] [cursor=pointer]
+              - button "Repeat Search [ undefined ]" [ref=e2655] [cursor=pointer]
+              - button "Edit SBC Template [ KeyE ]" [ref=e2656] [cursor=pointer]
+              - button "Add Multiple Players [ KeyM ]" [ref=e2657] [cursor=pointer]
+            - generic [ref=e2658]:
+              - generic [ref=e2659]:
+                - text: 
+                - generic [ref=e2660]: Repeatable
+              - generic [ref=e2661]:
+                - text: 
+                - generic [ref=e2662]: "Expires In: 28 Days"
+              - generic [ref=e2663]:
+                - text: 
+                - generic [ref=e2664]: Completed 14 times
+          - generic [ref=e2665]:
+            - generic [ref=e2666]:
+              - generic [ref=e2667] [cursor=pointer]:
+                - generic [ref=e2668]: Requirements
+                - generic [ref=e2672]: 2/2 
+              - generic [ref=e2673]:
+                - generic [ref=e2674]:
+                  - generic [ref=e2675]: Rating
+                  - generic [ref=e2678]: "84"
+                - generic [ref=e2679]:
+                  - generic [ref=e2680]: Chemistry
+                  - generic [ref=e2681]:
+                    - generic [ref=e2682]: 2/33
+                    - button "" [ref=e2683] [cursor=pointer]
+              - button "Calculate Missing Ratings" [ref=e2684] [cursor=pointer]
+            - generic [ref=e2685]:
+              - generic [ref=e2686]:
+                - generic [ref=e2688]:
+                  - generic [ref=e2689]:
+                    - generic [ref=e2690]: Pitch
+                    - generic [ref=e2692]: "0"
+                  - generic [ref=e2693]:
+                    - generic [ref=e2694]: Subs
+                    - generic [ref=e2696]: "0"
+                  - generic [ref=e2697]:
+                    - generic [ref=e2698]: Reserves
+                    - generic [ref=e2700]: "0"
+                  - generic [ref=e2701]:
+                    - generic [ref=e2702]: Total
+                    - generic [ref=e2704]: "0"
+                - generic [ref=e2812]:
+                  - generic [ref=e2814]: GK
+                  - generic [ref=e2816]:    
+                  - generic [ref=e2817] [cursor=pointer]:
+                    - generic [ref=e2820]:
+                      - generic [ref=e2821]:
+                        - generic [ref=e2822]: "85"
+                        - generic [ref=e2823]: CB
+                        - generic [ref=e2824]: 
+                        - generic [ref=e2825]: 
+                      - generic: 
+                      - generic [ref=e2826]: GER 1
+                      - generic [ref=e2828]: 3L 3
+                    - text:           
+                - generic [ref=e2829]:
+                  - generic [ref=e2831]: RB
+                  - generic [ref=e2833]:
+                    - generic [ref=e2834]: 
+                    - generic [ref=e2835]: 
+                    - generic [ref=e2836]: 
+                  - generic [ref=e2837] [cursor=pointer]:
+                    - generic [ref=e2840]:
+                      - generic [ref=e2841]:
+                        - generic [ref=e2842]: "85"
+                        - generic [ref=e2843]: RB
+                        - generic [ref=e2844]: 
+                        - text: 
+                      - generic [ref=e2845]: ESP 1
+                      - generic [ref=e2846]:
+                        - generic [ref=e2847]: RM
+                        - generic [ref=e2848]: 3L 3
+                    - text:            
+                - generic [ref=e2849]:
+                  - generic [ref=e2851]: CB
+                  - generic [ref=e2853]:    
+                  - generic [ref=e2854] [cursor=pointer]:
+                    - generic [ref=e2857]:
+                      - generic [ref=e2858]:
+                        - generic [ref=e2859]: "84"
+                        - generic [ref=e2860]: RM
+                        - generic [ref=e2861]: 
+                        - generic [ref=e2862]: 
+                      - generic: 
+                      - generic [ref=e2863]: SAU 1
+                      - generic [ref=e2864]:
+                        - generic [ref=e2865]: RW
+                        - generic [ref=e2866]: 5R 4
+                    - text:           
+                - generic [ref=e2867]:
+                  - generic [ref=e2869]: CB
+                  - generic [ref=e2871]:    
+                  - generic [ref=e2872] [cursor=pointer]:
+                    - generic [ref=e2875]:
+                      - generic [ref=e2876]:
+                        - generic [ref=e2877]: "84"
+                        - generic [ref=e2878]: LB
+                        - generic [ref=e2879]: 
+                        - generic [ref=e2880]: 
+                      - generic: 
+                      - generic [ref=e2881]: ENG 1
+                      - generic [ref=e2882]:
+                        - generic [ref=e2883]: LM
+                        - generic [ref=e2884]: LW
+                        - generic [ref=e2885]: 4R 4
+                    - text:           
+                - generic [ref=e2886]:
+                  - generic [ref=e2888]: LB
+                  - generic [ref=e2890]:
+                    - generic [ref=e2891]: 
+                    - generic [ref=e2892]: 
+                    - generic [ref=e2893]: 
+                  - generic [ref=e2894] [cursor=pointer]:
+                    - generic [ref=e2897]:
+                      - generic [ref=e2898]:
+                        - generic [ref=e2899]: "84"
+                        - generic [ref=e2900]: LB
+                        - generic [ref=e2901]: 
+                        - generic [ref=e2902]: 
+                      - generic: 
+                      - generic [ref=e2903]: GER 1
+                      - generic [ref=e2904]:
+                        - generic [ref=e2905]: LB
+                        - generic [ref=e2906]: LW
+                        - generic [ref=e2907]: 4R 2
+                    - text:          +  
+                - generic [ref=e2909]:
+                  - generic [ref=e2911]: CM
+                  - generic [ref=e2913]:    
+                  - generic [ref=e2914] [cursor=pointer]:
+                    - generic [ref=e2917]:
+                      - generic [ref=e2918]:
+                        - generic [ref=e2919]: "83"
+                        - generic [ref=e2920]: LM
+                        - generic [ref=e2921]: 
+                        - generic [ref=e2922]: 
+                      - generic: 
+                      - generic [ref=e2923]: SAU 1
+                      - generic [ref=e2924]:
+                        - generic [ref=e2925]: RM
+                        - generic [ref=e2926]: LW
+                        - generic [ref=e2927]: 5L 3
+                    - text:          +   
+                - generic [ref=e2929]:
+                  - generic [ref=e2931]: CM
+                  - generic [ref=e2933]:
+                    - generic [ref=e2934]: 
+                    - generic [ref=e2935]: 
+                    - generic [ref=e2936]: 
+                  - generic [ref=e2937] [cursor=pointer]:
+                    - generic [ref=e2940]:
+                      - generic [ref=e2941]:
+                        - generic [ref=e2942]: "83"
+                        - generic [ref=e2943]: CM
+                        - generic [ref=e2944]: 
+                        - generic [ref=e2945]: 
+                      - generic: 
+                      - generic [ref=e2946]: ESP 1
+                      - generic [ref=e2947]:
+                        - generic [ref=e2948]: RB
+                        - generic [ref=e2949]: CM
+                        - generic [ref=e2950]: 3L 3
+                    - text:            
+                - generic [ref=e2951]:
+                  - generic [ref=e2953]: CM
+                  - generic [ref=e2955]:
+                    - generic [ref=e2956]: 
+                    - generic [ref=e2957]: 
+                    - generic [ref=e2958]: 
+                  - generic [ref=e2959] [cursor=pointer]:
+                    - generic [ref=e2962]:
+                      - generic [ref=e2963]:
+                        - generic [ref=e2964]: "83"
+                        - generic [ref=e2965]: CM
+                        - generic [ref=e2966]: 
+                        - generic [ref=e2967]: 
+                      - generic: 
+                      - generic [ref=e2968]: ITA 1
+                      - generic [ref=e2969]:
+                        - generic [ref=e2970]: CDM
+                        - generic [ref=e2971]: CAM
+                        - generic [ref=e2972]: 4L 4
+                    - text:           
+                - generic [ref=e2973]:
+                  - generic [ref=e2975]: CAM
+                  - generic [ref=e2977]:    
+                  - generic [ref=e2978] [cursor=pointer]:
+                    - generic [ref=e2981]:
+                      - generic [ref=e2982]:
+                        - generic [ref=e2983]: "83"
+                        - generic [ref=e2984]: RM
+                        - generic [ref=e2985]: 
+                        - generic [ref=e2986]: 
+                      - generic: 
+                      - generic [ref=e2987]: ENG 1
+                      - generic [ref=e2988]:
+                        - generic [ref=e2989]: RW
+                        - generic [ref=e2990]: ST
+                        - generic [ref=e2991]: 4R 4
+                    - text:           
+                - generic [ref=e2992]:
+                  - generic [ref=e2994]: CAM
+                  - generic [ref=e2996]:    
+                  - generic [ref=e2997] [cursor=pointer]:
+                    - generic [ref=e3000]:
+                      - generic [ref=e3001]:
+                        - generic [ref=e3002]: "83"
+                        - generic [ref=e3003]: CDM
+                        - generic [ref=e3004]: 
+                        - generic [ref=e3005]: 
+                      - generic: 
+                      - generic [ref=e3006]: TUR 1
+                      - generic [ref=e3007]:
+                        - generic [ref=e3008]: CM
+                        - generic [ref=e3009]: 3L 3
+                    - text:           
+                - generic [ref=e3010]:
+                  - generic [ref=e3012]: ST
+                  - generic [ref=e3014]:    
+                  - generic [ref=e3015] [cursor=pointer]:
+                    - generic [ref=e3018]:
+                      - generic [ref=e3019]:
+                        - generic [ref=e3020]: "83"
+                        - generic [ref=e3021]: CDM
+                        - generic [ref=e3022]: 
+                        - generic [ref=e3023]: 
+                      - generic: 
+                      - generic [ref=e3024]: ENG 1
+                      - generic [ref=e3025]:
+                        - generic [ref=e3026]: CM
+                        - generic [ref=e3027]: 3L 4
+                    - text:          
+              - button " Work Area" [ref=e2749] [cursor=pointer]:
+                - generic [ref=e2750]: 
+                - generic [ref=e2751]: Work Area
+              - button " Submit" [ref=e2752] [cursor=pointer]:
+                - generic [ref=e2753]: 
+                - generic [ref=e2754]: Submit
+              - generic [ref=e2755]:
+                - generic [ref=e2756]:
+                  - generic [ref=e3028]:
+                    - text:   
+                    - generic [ref=e3029] [cursor=pointer]:          
+                  - generic [ref=e3030]:
+                    - text:   
+                    - generic [ref=e3031] [cursor=pointer]:          
+                  - generic [ref=e3032]:
+                    - text:   
+                    - generic [ref=e3033] [cursor=pointer]:          
+                  - generic [ref=e3034]:
+                    - text:   
+                    - generic [ref=e3035] [cursor=pointer]:          
+                  - generic [ref=e3036]:
+                    - text:   
+                    - generic [ref=e3037] [cursor=pointer]:          
+                  - generic [ref=e3038]:
+                    - text:   
+                    - generic [ref=e3039] [cursor=pointer]:          
+                  - generic [ref=e3040]:
+                    - text:   
+                    - generic [ref=e3041] [cursor=pointer]:          
+                  - generic [ref=e3042]:
+                    - text:   
+                    - generic [ref=e3043] [cursor=pointer]:          
+                  - generic [ref=e3044]:
+                    - text:   
+                    - generic [ref=e3045] [cursor=pointer]:          
+                  - generic [ref=e3046]:
+                    - text:   
+                    - generic [ref=e3047] [cursor=pointer]:          
+                  - generic [ref=e3048]:
+                    - text:   
+                    - generic [ref=e3049] [cursor=pointer]:          
+                  - generic [ref=e3050]:
+                    - text:   
+                    - generic [ref=e3051] [cursor=pointer]:          
+                - generic [ref=e2781]:
+                  - button "Send To Field" [ref=e2782] [cursor=pointer]
+                  - button "Send to Field to Position" [ref=e2783] [cursor=pointer]
+                  - button "Send to Club" [ref=e2784] [cursor=pointer]
+                - paragraph [ref=e2785]:
+                  - text: This is a working area for Players in SBC.
+                  - text: These players will not be removed from your Club when the Challenge is submitted.
+            - generic:
+              - generic:
+                - heading "Challenge Requirements" [level=3]
+                - list:
+                  - listitem: "Team Rating: Min. 84 "
+                  - listitem: "Number of Players in the Squad: 11 "
+      - navigation [ref=e2786]:
+        - button " Home" [ref=e2787] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2788]: Home
+        - button " Squads" [ref=e2789] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2790]: Squads
+        - button " Transfers" [ref=e2791] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2792]: Transfers
+        - button " Store" [ref=e2793] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2794]: Store
+        - button " Club" [ref=e2795] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2796]: Club
+        - button " SBC" [ref=e2797] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2798]: SBC
+        - button " Evolutions" [ref=e2799] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2800]: Evolutions
+        - button " Settings" [ref=e2801] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2802]: Settings
+        - button "Paletools" [ref=e2803] [cursor=pointer]:
+          - img [ref=e2804]
+          - generic [ref=e2805]: Paletools
+        - button " Club Analyzer" [ref=e2806] [cursor=pointer]:
+          - text: 
+          - generic [ref=e2807]: Club Analyzer
+  - text: 
